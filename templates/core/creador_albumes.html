@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Álbumes | StreamFlow{% endblock %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h1 class="h4">Crear álbum</h1>
+                {% if artista %}
+                    <form method="post">
+                        {% csrf_token %}
+                        {{ form.as_p }}
+                        <button class="btn btn-streamflow" type="submit">Guardar</button>
+                    </form>
+                {% else %}
+                    <p class="text-muted mb-0">No existe un artista asociado al creador actual.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-8">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h2 class="h5">Mis álbumes</h2>
+                {% for album in albumes %}
+                    <div class="py-3 border-bottom d-flex justify-content-between">
+                        <div>
+                            <strong>{{ album.nombre }}</strong>
+                            <div class="small text-muted">
+                                {% if is_admin_catalog %}{{ album.artista.nombre }} · {% endif %}
+                                {{ album.estado }} · {{ album.fechalanzamiento|default:"Sin fecha" }}
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a class="btn btn-sm btn-outline-secondary" href="{% url 'editar_album' album.albumid %}">Editar</a>
+                            <form method="post" action="{% url 'eliminar_album' album.albumid %}">
+                                {% csrf_token %}
+                                <button class="btn btn-sm btn-outline-danger" type="submit">Eliminar</button>
+                            </form>
+                        </div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">No hay álbumes registrados.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

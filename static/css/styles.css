@@ -1,0 +1,92 @@
+:root {
+    --sf-ink: #14213d;
+    --sf-deep: #0d1b2a;
+    --sf-accent: #fca311;
+    --sf-cream: #f8f5ef;
+    --sf-mint: #d9f0e4;
+}
+
+body {
+    background:
+        radial-gradient(circle at top left, rgba(252, 163, 17, 0.12), transparent 30%),
+        linear-gradient(180deg, #fdfaf4 0%, #eef3f8 100%);
+    color: var(--sf-ink);
+    min-height: 100vh;
+}
+
+.streamflow-navbar {
+    background: linear-gradient(120deg, var(--sf-deep), var(--sf-ink));
+}
+
+.streamflow-card {
+    border: 1px solid rgba(20, 33, 61, 0.08);
+    border-radius: 1.25rem;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+}
+
+.hero-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    background: linear-gradient(135deg, rgba(20, 33, 61, 0.95), rgba(13, 27, 42, 0.88));
+    color: white;
+}
+
+.metric-card {
+    background: white;
+    border-radius: 1.25rem;
+    padding: 1.25rem;
+    box-shadow: 0 18px 30px rgba(20, 33, 61, 0.08);
+    height: 100%;
+}
+
+.metric-card span {
+    display: block;
+    color: #5a6473;
+    font-size: 0.92rem;
+}
+
+.metric-card strong {
+    display: block;
+    font-size: 2rem;
+    color: var(--sf-ink);
+}
+
+.btn-streamflow {
+    background: var(--sf-accent);
+    border-color: var(--sf-accent);
+    color: var(--sf-deep);
+    font-weight: 600;
+}
+
+.btn-streamflow:hover,
+.btn-streamflow:focus {
+    background: #ffbc4b;
+    border-color: #ffbc4b;
+    color: var(--sf-deep);
+}
+
+.btn-streamflow-outline {
+    border: 1px solid var(--sf-ink);
+    color: var(--sf-ink);
+}
+
+.btn-streamflow-outline:hover {
+    background: var(--sf-ink);
+    color: white;
+}
+
+.table {
+    --bs-table-bg: transparent;
+}
+
+@media (max-width: 768px) {
+    .hero-panel {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

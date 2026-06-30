@@ -1,0 +1,98 @@
+{
+  "disqueras": [
+    {
+      "disqueraId": 1,
+      "nombre": "Andes Music",
+      "pais": "Ecuador"
+    },
+    {
+      "disqueraId": 2,
+      "nombre": "Latam Beats",
+      "pais": "Colombia"
+    }
+  ],
+  "artistas": [
+    {
+      "artistaId": 1,
+      "nombre": "Nova Andina",
+      "pais": "Ecuador",
+      "disqueraId": 1,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 2,
+      "nombre": "Sol Urbano",
+      "pais": "Colombia",
+      "disqueraId": 2,
+      "estado": "Activo"
+    }
+  ],
+  "albumes": [
+    {
+      "albumId": 1,
+      "nombre": "Altura",
+      "fechaLanzamiento": "2025-01-15",
+      "artistaId": 1,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 2,
+      "nombre": "Ciudad Luz",
+      "fechaLanzamiento": "2025-02-20",
+      "artistaId": 2,
+      "estado": "Activo"
+    }
+  ],
+  "generos": [
+    {
+      "generoId": 1,
+      "nombre": "Pop"
+    },
+    {
+      "generoId": 2,
+      "nombre": "Indie"
+    },
+    {
+      "generoId": 3,
+      "nombre": "Urbano"
+    }
+  ],
+  "canciones": [
+    {
+      "cancionId": 1,
+      "titulo": "Cielo de Quito",
+      "duracion": 214,
+      "estado": "Activa",
+      "albumId": 1,
+      "fechaLanzamiento": "2025-01-15",
+      "generos": [1, 2]
+    },
+    {
+      "cancionId": 2,
+      "titulo": "Ruta Norte",
+      "duracion": 198,
+      "estado": "Activa",
+      "albumId": 1,
+      "fechaLanzamiento": "2025-01-16",
+      "generos": [2]
+    },
+    {
+      "cancionId": 3,
+      "titulo": "Neon Sur",
+      "duracion": 205,
+      "estado": "Activa",
+      "albumId": 2,
+      "fechaLanzamiento": "2025-02-20",
+      "generos": [1, 3]
+    },
+    {
+      "cancionId": 4,
+      "titulo": "Metro Azul",
+      "duracion": 231,
+      "estado": "Activa",
+      "albumId": 2,
+      "fechaLanzamiento": "2025-02-21",
+      "generos": [3]
+    }
+  ]
+}

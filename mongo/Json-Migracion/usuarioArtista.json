@@ -1,0 +1,294 @@
+{
+  "usuarios_artistas": [
+    {
+      "usuarioId": 1,
+      "artistaId": 1,
+      "fechaSeguimiento": "2026-04-29T15:17:49.317"
+    },
+    {
+      "usuarioId": 1,
+      "artistaId": 3,
+      "fechaSeguimiento": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 1,
+      "artistaId": 4,
+      "fechaSeguimiento": "2026-05-29T00:00:06.950"
+    },
+    {
+      "usuarioId": 1,
+      "artistaId": 31,
+      "fechaSeguimiento": "2026-05-29T00:06:54.877"
+    },
+    {
+      "usuarioId": 2,
+      "artistaId": 6,
+      "fechaSeguimiento": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 2,
+      "artistaId": 14,
+      "fechaSeguimiento": "2026-05-29T01:02:15.930"
+    },
+    {
+      "usuarioId": 2,
+      "artistaId": 20,
+      "fechaSeguimiento": "2026-05-29T01:02:13.060"
+    },
+    {
+      "usuarioId": 2,
+      "artistaId": 31,
+      "fechaSeguimiento": "2026-05-29T01:02:06.603"
+    },
+    {
+      "usuarioId": 3,
+      "artistaId": 9,
+      "fechaSeguimiento": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 4,
+      "artistaId": 12,
+      "fechaSeguimiento": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 5,
+      "artistaId": 15,
+      "fechaSeguimiento": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 6,
+      "artistaId": 18,
+      "fechaSeguimiento": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 7,
+      "artistaId": 21,
+      "fechaSeguimiento": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 8,
+      "artistaId": 24,
+      "fechaSeguimiento": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 9,
+      "artistaId": 27,
+      "fechaSeguimiento": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 10,
+      "artistaId": 30,
+      "fechaSeguimiento": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 11,
+      "artistaId": 3,
+      "fechaSeguimiento": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 12,
+      "artistaId": 6,
+      "fechaSeguimiento": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 13,
+      "artistaId": 9,
+      "fechaSeguimiento": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 14,
+      "artistaId": 12,
+      "fechaSeguimiento": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 15,
+      "artistaId": 15,
+      "fechaSeguimiento": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 16,
+      "artistaId": 18,
+      "fechaSeguimiento": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 17,
+      "artistaId": 21,
+      "fechaSeguimiento": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 18,
+      "artistaId": 24,
+      "fechaSeguimiento": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 19,
+      "artistaId": 27,
+      "fechaSeguimiento": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 20,
+      "artistaId": 30,
+      "fechaSeguimiento": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 21,
+      "artistaId": 3,
+      "fechaSeguimiento": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 22,
+      "artistaId": 6,
+      "fechaSeguimiento": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 23,
+      "artistaId": 9,
+      "fechaSeguimiento": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 24,
+      "artistaId": 12,
+      "fechaSeguimiento": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 25,
+      "artistaId": 15,
+      "fechaSeguimiento": "2025-04-26T00:00:00"
+    },
+    {
+      "usuarioId": 26,
+      "artistaId": 18,
+      "fechaSeguimiento": "2025-04-27T00:00:00"
+    },
+    {
+      "usuarioId": 27,
+      "artistaId": 21,
+      "fechaSeguimiento": "2025-04-28T00:00:00"
+    },
+    {
+      "usuarioId": 28,
+      "artistaId": 24,
+      "fechaSeguimiento": "2025-04-29T00:00:00"
+    },
+    {
+      "usuarioId": 29,
+      "artistaId": 27,
+      "fechaSeguimiento": "2025-04-30T00:00:00"
+    },
+    {
+      "usuarioId": 30,
+      "artistaId": 30,
+      "fechaSeguimiento": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 31,
+      "artistaId": 3,
+      "fechaSeguimiento": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 32,
+      "artistaId": 6,
+      "fechaSeguimiento": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 33,
+      "artistaId": 9,
+      "fechaSeguimiento": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 34,
+      "artistaId": 12,
+      "fechaSeguimiento": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 35,
+      "artistaId": 15,
+      "fechaSeguimiento": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 36,
+      "artistaId": 18,
+      "fechaSeguimiento": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 37,
+      "artistaId": 21,
+      "fechaSeguimiento": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 38,
+      "artistaId": 24,
+      "fechaSeguimiento": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 39,
+      "artistaId": 27,
+      "fechaSeguimiento": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 40,
+      "artistaId": 30,
+      "fechaSeguimiento": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 41,
+      "artistaId": 3,
+      "fechaSeguimiento": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 42,
+      "artistaId": 6,
+      "fechaSeguimiento": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 43,
+      "artistaId": 9,
+      "fechaSeguimiento": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 44,
+      "artistaId": 12,
+      "fechaSeguimiento": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 45,
+      "artistaId": 15,
+      "fechaSeguimiento": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 46,
+      "artistaId": 18,
+      "fechaSeguimiento": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 47,
+      "artistaId": 21,
+      "fechaSeguimiento": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 48,
+      "artistaId": 24,
+      "fechaSeguimiento": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 49,
+      "artistaId": 27,
+      "fechaSeguimiento": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 50,
+      "artistaId": 30,
+      "fechaSeguimiento": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 51,
+      "artistaId": 31,
+      "fechaSeguimiento": "2026-05-29T01:11:03.623"
+    },
+    {
+      "usuarioId": 53,
+      "artistaId": 34,
+      "fechaSeguimiento": "2026-05-29T02:05:49.987"
+    }
+  ]
+}

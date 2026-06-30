@@ -1,0 +1,396 @@
+{
+  "albumes": [
+    {
+      "albumId": 1,
+      "nombre": "Un Verano Sin Ti",
+      "fechaLanzamiento": "2021-02-05",
+      "artistaId": 1,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 2,
+      "nombre": "Mañana Será Bonito",
+      "fechaLanzamiento": "2021-03-12",
+      "artistaId": 2,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 3,
+      "nombre": "Feliz Cumpleaños Ferxxo",
+      "fechaLanzamiento": "2021-04-16",
+      "artistaId": 3,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 4,
+      "nombre": "Pies Descalzos",
+      "fechaLanzamiento": "2021-05-21",
+      "artistaId": 4,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 5,
+      "nombre": "Scorpion",
+      "fechaLanzamiento": "2021-06-25",
+      "artistaId": 5,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 6,
+      "nombre": "Midnights",
+      "fechaLanzamiento": "2021-07-30",
+      "artistaId": 6,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 7,
+      "nombre": "After Hours",
+      "fechaLanzamiento": "2021-09-03",
+      "artistaId": 7,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 8,
+      "nombre": "Future Nostalgia",
+      "fechaLanzamiento": "2021-10-08",
+      "artistaId": 8,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 9,
+      "nombre": "Sesiones Vol 1",
+      "fechaLanzamiento": "2021-11-12",
+      "artistaId": 9,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 10,
+      "nombre": "Primer Día de Clases",
+      "fechaLanzamiento": "2021-12-17",
+      "artistaId": 10,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 11,
+      "nombre": "Easy Money Baby",
+      "fechaLanzamiento": "2022-01-21",
+      "artistaId": 11,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 12,
+      "nombre": "Vice Versa",
+      "fechaLanzamiento": "2022-02-25",
+      "artistaId": 12,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 13,
+      "nombre": "Real Hasta La Muerte",
+      "fechaLanzamiento": "2022-04-01",
+      "artistaId": 13,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 14,
+      "nombre": "Colores",
+      "fechaLanzamiento": "2022-05-06",
+      "artistaId": 14,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 15,
+      "nombre": "Papi Juancho",
+      "fechaLanzamiento": "2022-06-10",
+      "artistaId": 15,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 16,
+      "nombre": "Positions",
+      "fechaLanzamiento": "2022-07-15",
+      "artistaId": 16,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 17,
+      "nombre": "24K Magic",
+      "fechaLanzamiento": "2022-08-19",
+      "artistaId": 17,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 18,
+      "nombre": "Por Primera Vez",
+      "fechaLanzamiento": "2022-09-23",
+      "artistaId": 18,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 19,
+      "nombre": "Dharma",
+      "fechaLanzamiento": "2022-10-28",
+      "artistaId": 19,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 20,
+      "nombre": "Donde Quiero Estar",
+      "fechaLanzamiento": "2022-12-02",
+      "artistaId": 20,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 21,
+      "nombre": "Sobre el Amor y Sus Efectos",
+      "fechaLanzamiento": "2023-01-06",
+      "artistaId": 21,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 22,
+      "nombre": "Mercury Act 1",
+      "fechaLanzamiento": "2023-02-10",
+      "artistaId": 22,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 23,
+      "nombre": "Music of the Spheres",
+      "fechaLanzamiento": "2023-03-17",
+      "artistaId": 23,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 24,
+      "nombre": "Sour",
+      "fechaLanzamiento": "2023-04-21",
+      "artistaId": 24,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 25,
+      "nombre": "Motomami",
+      "fechaLanzamiento": "2023-05-26",
+      "artistaId": 25,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 26,
+      "nombre": "Parte de Mí",
+      "fechaLanzamiento": "2023-06-30",
+      "artistaId": 26,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 27,
+      "nombre": "Cupido",
+      "fechaLanzamiento": "2023-08-04",
+      "artistaId": 27,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 28,
+      "nombre": "Homerun",
+      "fechaLanzamiento": "2023-09-08",
+      "artistaId": 28,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 29,
+      "nombre": "Mar Rendón Live",
+      "fechaLanzamiento": "2023-10-13",
+      "artistaId": 29,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 30,
+      "nombre": "Siempre Contigo",
+      "fechaLanzamiento": "2023-11-17",
+      "artistaId": 30,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 31,
+      "nombre": "Un Verano Sin Ti Deluxe 31",
+      "fechaLanzamiento": "2023-12-22",
+      "artistaId": 1,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 32,
+      "nombre": "Mañana Será Bonito Deluxe 32",
+      "fechaLanzamiento": "2024-01-26",
+      "artistaId": 2,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 33,
+      "nombre": "Feliz Cumpleaños Ferxxo Deluxe 33",
+      "fechaLanzamiento": "2024-03-01",
+      "artistaId": 3,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 34,
+      "nombre": "Pies Descalzos Deluxe 34",
+      "fechaLanzamiento": "2024-04-05",
+      "artistaId": 4,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 35,
+      "nombre": "Scorpion Deluxe 35",
+      "fechaLanzamiento": "2024-05-10",
+      "artistaId": 5,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 36,
+      "nombre": "Midnights Deluxe 36",
+      "fechaLanzamiento": "2024-06-14",
+      "artistaId": 6,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 37,
+      "nombre": "After Hours Deluxe 37",
+      "fechaLanzamiento": "2024-07-19",
+      "artistaId": 7,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 38,
+      "nombre": "Future Nostalgia Deluxe 38",
+      "fechaLanzamiento": "2024-08-23",
+      "artistaId": 8,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 39,
+      "nombre": "Sesiones Vol 1 Deluxe 39",
+      "fechaLanzamiento": "2024-09-27",
+      "artistaId": 9,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 40,
+      "nombre": "Primer Día de Clases Deluxe 40",
+      "fechaLanzamiento": "2024-11-01",
+      "artistaId": 10,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 41,
+      "nombre": "Easy Money Baby Deluxe 41",
+      "fechaLanzamiento": "2024-12-06",
+      "artistaId": 11,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 42,
+      "nombre": "Vice Versa Deluxe 42",
+      "fechaLanzamiento": "2025-01-10",
+      "artistaId": 12,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 43,
+      "nombre": "Real Hasta La Muerte Deluxe 43",
+      "fechaLanzamiento": "2025-02-14",
+      "artistaId": 13,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 44,
+      "nombre": "Colores Deluxe 44",
+      "fechaLanzamiento": "2025-03-21",
+      "artistaId": 14,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 45,
+      "nombre": "Papi Juancho Deluxe 45",
+      "fechaLanzamiento": "2025-04-25",
+      "artistaId": 15,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 46,
+      "nombre": "Positions Deluxe 46",
+      "fechaLanzamiento": "2025-05-30",
+      "artistaId": 16,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 47,
+      "nombre": "24K Magic Deluxe 47",
+      "fechaLanzamiento": "2025-07-04",
+      "artistaId": 17,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 48,
+      "nombre": "Por Primera Vez Deluxe 48",
+      "fechaLanzamiento": "2025-08-08",
+      "artistaId": 18,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 49,
+      "nombre": "Dharma Deluxe 49",
+      "fechaLanzamiento": "2025-09-12",
+      "artistaId": 19,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 50,
+      "nombre": "Donde Quiero Estar Deluxe 50",
+      "fechaLanzamiento": "2025-10-17",
+      "artistaId": 20,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 51,
+      "nombre": "Despacito",
+      "fechaLanzamiento": "2026-05-29",
+      "artistaId": 31,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 52,
+      "nombre": "Primero",
+      "fechaLanzamiento": "2026-05-29",
+      "artistaId": 32,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 53,
+      "nombre": "Noches de Quito",
+      "fechaLanzamiento": "2026-01-15",
+      "artistaId": 34,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 54,
+      "nombre": "Latidos Digitales",
+      "fechaLanzamiento": "2026-03-20",
+      "artistaId": 34,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 55,
+      "nombre": "BallenatosAlejandro",
+      "fechaLanzamiento": "2026-05-31",
+      "artistaId": 34,
+      "estado": "Activo"
+    },
+    {
+      "albumId": 56,
+      "nombre": "MixBallenatosAlejandro",
+      "fechaLanzamiento": "2026-05-31",
+      "artistaId": 34,
+      "estado": "Activo"
+    }
+  ]
+}

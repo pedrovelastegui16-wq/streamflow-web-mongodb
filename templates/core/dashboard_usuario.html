@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}Dashboard Usuario | StreamFlow{% endblock %}
+{% block content %}
+<section class="hero-panel mb-4">
+    <div>
+        <h1 class="display-6 mb-2">Hola, {{ user_obj.nombre }}</h1>
+        <p class="mb-0 text-muted">Explora tu música, playlists y recomendaciones.</p>
+    </div>
+    <div class="badge bg-success-subtle text-success-emphasis px-3 py-2 rounded-pill">
+        {% if subscription_active %}Usuario Premium{% else %}Usuario Free{% endif %}
+    </div>
+</section>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3"><div class="metric-card"><span>Catálogo activo</span><strong>{{ stats.catalogo }}</strong></div></div>
+    <div class="col-md-3"><div class="metric-card"><span>Mis playlists</span><strong>{{ stats.playlists }}</strong></div></div>
+    <div class="col-md-3"><div class="metric-card"><span>Reproducciones</span><strong>{{ stats.reproducciones }}</strong></div></div>
+    <div class="col-md-3"><div class="metric-card"><span>Likes</span><strong>{{ stats.likes }}</strong></div></div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="card streamflow-card h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Canciones destacadas</h2>
+                    <a href="{% url 'catalogo_canciones' %}">Ver catálogo</a>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for cancion in canciones %}
+                        <div class="list-group-item px-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <strong>{{ cancion.titulo }}</strong>
+                                    <div class="small text-muted">{{ cancion.album.artista.nombre }} · {{ cancion.album.nombre }}</div>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <form method="post" action="{% url 'reproducir_cancion' cancion.cancionid %}">
+                                        {% csrf_token %}
+                                        <input type="hidden" name="next" value="{% url 'dashboard_usuario' %}">
+                                        <button class="btn btn-sm btn-streamflow-outline">Reproducir</button>
+                                    </form>
+                                    <a class="btn btn-sm btn-outline-success" href="{% url 'descargar_cancion' cancion.cancionid %}">Descargar</a>
+                                </div>
+                            </div>
+                        </div>
+                    {% empty %}
+                        <p class="text-muted mb-0">No hay canciones activas disponibles.</p>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-5">
+        <div class="card streamflow-card mb-4">
+            <div class="card-body">
+                <h2 class="h5">Recomendaciones</h2>
+                {% for recomendacion in recomendaciones %}
+                    <div class="py-2 border-bottom">
+                        <strong>{{ recomendacion.cancion.titulo }}</strong>
+                        <div class="small text-muted">{{ recomendacion.cancion.album.artista.nombre }}{% if recomendacion.motivo %} · {{ recomendacion.motivo }}{% endif %}</div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">Todavía no hay recomendaciones disponibles en la base de datos.</p>
+                {% endfor %}
+            </div>
+        </div>
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h2 class="h5">Historial reciente</h2>
+                {% for item in historial %}
+                    <div class="py-2 border-bottom">
+                        <strong>{{ item.cancion.titulo }}</strong>
+                        <div class="small text-muted">{{ item.fechahora|date:"d/m/Y H:i" }} · {{ item.dispositivo|default:"Web" }}</div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">Aún no tienes reproducciones registradas.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

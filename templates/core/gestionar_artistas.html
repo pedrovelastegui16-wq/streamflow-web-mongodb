@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Artistas | StreamFlow{% endblock %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h1 class="h4">Crear artista</h1>
+                <form method="post">
+                    {% csrf_token %}
+                    {{ form.as_p }}
+                    <button class="btn btn-streamflow" type="submit">Guardar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-8">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h2 class="h5">Catálogo de artistas</h2>
+                {% for artista in artistas %}
+                    <div class="py-3 border-bottom">
+                        <strong>{{ artista.nombre }}</strong>
+                        <div class="small text-muted">{{ artista.pais|default:"Sin país" }} · {{ artista.disquera.nombre|default:"Sin disquera" }} · {{ artista.estado }}</div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">No hay artistas registrados.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}{{ playlist.nombre }} | StreamFlow{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-start mb-4">
+    <div>
+        <h1 class="h3 mb-1">{{ playlist.nombre }}</h1>
+        <p class="text-muted mb-0">{{ playlist.privacidad }} · {{ playlist.estado }}</p>
+    </div>
+    <a class="btn btn-outline-secondary" href="{% url 'playlists' %}">Volver</a>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Canciones de la playlist</h2>
+                    <span class="small text-muted">Detalle desde vista `vw_CancionesPorPlaylist`</span>
+                </div>
+                {% for cancion in canciones %}
+                    <div class="py-3 border-bottom">
+                        <div class="d-flex justify-content-between align-items-start gap-3">
+                            <div>
+                                <strong>{{ cancion.titulo }}</strong>
+                                <div class="small text-muted">{{ cancion.artista }} · {{ cancion.album }} · Orden {{ cancion.orden|default:"-" }}</div>
+                            </div>
+                            <form method="post" action="{% url 'eliminar_cancion_playlist' playlist.playlistid cancion.cancionId|default:cancion.cancionId %}">
+                                {% csrf_token %}
+                                <button class="btn btn-sm btn-outline-danger" type="submit">Quitar</button>
+                            </form>
+                        </div>
+                        {% if move_targets %}
+                            <form class="row g-2 mt-2" method="post" action="{% url 'mover_cancion_playlist' playlist.playlistid cancion.cancionId|default:cancion.cancionId %}">
+                                {% csrf_token %}
+                                <div class="col-md-7">
+                                    <select name="playlistnueva" class="form-select form-select-sm" required>
+                                        <option value="">Mover a...</option>
+                                        {% for destino in move_targets %}
+                                            <option value="{{ destino.playlistid }}">{{ destino.nombre }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <input type="number" min="1" name="orden" class="form-control form-control-sm" value="{{ cancion.orden|default:'1' }}">
+                                </div>
+                                <div class="col-md-2">
+                                    <button class="btn btn-sm btn-outline-secondary w-100" type="submit">Mover</button>
+                                </div>
+                            </form>
+                        {% endif %}
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">La playlist aún no tiene canciones.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-5">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h2 class="h5">Agregar canciones</h2>
+                {% for cancion in catalogo %}
+                    <div class="py-2 border-bottom">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>{{ cancion.titulo }}</strong>
+                                <div class="small text-muted">{{ cancion.album.artista.nombre }}</div>
+                            </div>
+                            <form method="post" action="{% url 'agregar_cancion_playlist' playlist.playlistid cancion.cancionid %}">
+                                {% csrf_token %}
+                                <button class="btn btn-sm btn-streamflow-outline">Agregar</button>
+                            </form>
+                        </div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">No hay canciones activas disponibles.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

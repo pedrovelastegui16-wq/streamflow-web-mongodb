@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Playlists | StreamFlow{% endblock %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h1 class="h4">Nueva playlist</h1>
+                <form method="post">
+                    {% csrf_token %}
+                    {{ form.as_p }}
+                    <button class="btn btn-streamflow" type="submit">Crear playlist</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-8">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Mis playlists</h2>
+                    <span class="small text-muted">Resumen desde procedimiento `sp_PlaylistsPorUsuario`</span>
+                </div>
+                <div class="list-group list-group-flush">
+                    {% for playlist in playlists %}
+                        <div class="list-group-item px-0">
+                            <div class="d-flex justify-content-between align-items-center gap-3">
+                                <a class="text-decoration-none flex-grow-1" href="{% url 'playlist_detalle' playlist.playlistid %}">
+                                    <strong>{{ playlist.nombre }}</strong>
+                                    <div class="small text-muted">{{ playlist.privacidad }} · {{ playlist.estado }}</div>
+                                    {% for resumen in playlist_summary %}
+                                        {% if resumen.playlistId == playlist.playlistid %}
+                                            <div class="small text-muted">{{ resumen.totalCanciones }} canciones</div>
+                                        {% endif %}
+                                    {% endfor %}
+                                </a>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="small text-muted">{{ playlist.fechacreacion|date:"d/m/Y" }}</span>
+                                    <form method="post" action="{% url 'eliminar_playlist' playlist.playlistid %}">
+                                        {% csrf_token %}
+                                        <button class="btn btn-sm btn-outline-danger" type="submit">Eliminar</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    {% empty %}
+                        <p class="text-muted mb-0">Todavía no has creado playlists.</p>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

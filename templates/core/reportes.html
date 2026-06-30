@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Reportes | StreamFlow{% endblock %}
+{% block content %}
+<h1 class="h3 mb-4">Reportes y métricas</h1>
+
+{% if role == "Usuario" %}
+    <div class="card streamflow-card mb-4">
+        <div class="card-body">
+            <h2 class="h5">Filtrar por período</h2>
+            <form class="row g-2" method="get">
+                <div class="col-md-4">{{ filtro_form.fechainicio }}</div>
+                <div class="col-md-4">{{ filtro_form.fechafin }}</div>
+                <div class="col-md-4"><button class="btn btn-streamflow w-100" type="submit">Aplicar</button></div>
+            </form>
+        </div>
+    </div>
+    <div class="row g-4">
+        <div class="col-lg-6">
+            <div class="card streamflow-card"><div class="card-body"><h2 class="h5">Canciones más escuchadas</h2>{% for item in top_canciones_usuario %}<div class="py-2 border-bottom">{{ item.titulo }} <span class="text-muted">· {{ item.total }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos.</p>{% endfor %}</div></div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card streamflow-card"><div class="card-body"><h2 class="h5">Artistas más escuchados</h2>{% for item in top_artistas_usuario %}<div class="py-2 border-bottom">{{ item.artista }} <span class="text-muted">· {{ item.total }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos.</p>{% endfor %}</div></div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card streamflow-card"><div class="card-body"><h2 class="h5">Géneros más escuchados</h2>{% for item in top_generos_usuario %}<div class="py-2 border-bottom">{{ item.genero }} <span class="text-muted">· {{ item.total }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos.</p>{% endfor %}</div></div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card streamflow-card"><div class="card-body"><h2 class="h5">Tiempo total del período</h2><p class="display-6 mb-0">{{ tiempo_total_usuario }} segundos</p></div></div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card streamflow-card"><div class="card-body"><h2 class="h5">Canciones con Like</h2>{% for item in likes_usuario %}<div class="py-2 border-bottom">{{ item.titulo }} <span class="text-muted">· {{ item.artista }}</span></div>{% empty %}<p class="text-muted mb-0">No hay likes.</p>{% endfor %}</div></div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card streamflow-card"><div class="card-body"><h2 class="h5">Recomendaciones personalizadas</h2>{% for item in recomendaciones_usuario %}<div class="py-2 border-bottom">{{ item.titulo }} <span class="text-muted">· {{ item.artista }}{% if item.motivo %} · {{ item.motivo }}{% endif %}</span></div>{% empty %}<p class="text-muted mb-0">No hay recomendaciones.</p>{% endfor %}</div></div>
+        </div>
+        <div class="col-12">
+            <div class="card streamflow-card"><div class="card-body"><h2 class="h5">Historial de reproducciones</h2>{% for item in historial_filtrado_usuario|default:historial_vista_usuario %}<div class="py-2 border-bottom">{{ item.cancion }} <span class="text-muted">· {{ item.fechaHora|date:"d/m/Y H:i" }}</span></div>{% empty %}<p class="text-muted mb-0">No hay historial.</p>{% endfor %}</div></div>
+        </div>
+    </div>
+{% elif role == "Creador" %}
+    <div class="row g-4">
+        <div class="col-lg-4"><div class="metric-card"><span>Oyentes mensuales</span><strong>{{ metrics.oyentes_mensuales }}</strong></div></div>
+        <div class="col-lg-8"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Evolución de popularidad</h2>{% for item in metrics.popularidad_evolucion %}<div class="py-2 border-bottom">{{ item.mes }}/{{ item.anio }} <span class="text-muted">· {{ item.totalReproducciones }} reproducciones</span></div>{% empty %}<p class="text-muted mb-0">No hay histórico disponible.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Reproducciones por canción</h2>{% for item in metrics.reproducciones_por_cancion %}<div class="py-2 border-bottom">{{ item.titulo }} <span class="text-muted">· {{ item.total }}</span></div>{% empty %}<p class="text-muted mb-0">No hay reproducciones registradas.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Top canciones del artista</h2>{% for item in metrics.top_canciones %}<div class="py-2 border-bottom">{{ item.titulo }} <span class="text-muted">· {{ item.totalReproducciones }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos disponibles.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Países donde más se escucha</h2>{% for item in metrics.paises %}<div class="py-2 border-bottom">{{ item.paisReproduccion|default:"Desconocido" }} <span class="text-muted">· {{ item.total }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos disponibles.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Regalías generadas</h2>{% for item in metrics.regalias %}<div class="py-2 border-bottom">{{ item.estadoPago }} <span class="text-muted">· ${{ item.totalRegalias }}</span></div>{% empty %}<p class="text-muted mb-0">No hay regalías calculadas todavía.</p>{% endfor %}</div></div></div>
+        <div class="col-12"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Regalías por canción y período</h2>{% for item in metrics.regalias_por_cancion_periodo %}<div class="py-2 border-bottom">{{ item.titulo }} <span class="text-muted">· {{ item.periodoInicio }} a {{ item.periodoFin }} · ${{ item.montoTotal }} · {{ item.totalReproducciones }} reproducciones</span></div>{% empty %}<p class="text-muted mb-0">No hay regalías registradas.</p>{% endfor %}</div></div></div>
+    </div>
+{% elif role == "Administrador" %}
+    <div class="row g-4">
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Ingresos por suscripciones</h2>{% for item in ingresos %}<div class="py-2 border-bottom">{{ item.tipoPlan }} <span class="text-muted">· ${{ item.totalIngresos }}</span></div>{% empty %}<p class="text-muted mb-0">No hay ingresos disponibles.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Reproducciones por país</h2>{% for item in reproducciones_pais %}<div class="py-2 border-bottom">{{ item.paisReproduccion|default:"Desconocido" }} <span class="text-muted">· {{ item.totalReproducciones }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos disponibles.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Usuarios activos por período</h2>{% for item in usuarios_activos_periodo %}<p class="display-6 mb-0">{{ item.usuariosActivos }}</p>{% empty %}<p class="text-muted mb-0">No fue posible consultar el procedimiento.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Canciones más populares</h2>{% for item in canciones_populares %}<div class="py-2 border-bottom">{{ item.titulo }} <span class="text-muted">· {{ item.totalReproducciones }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Artistas más escuchados</h2>{% for item in artistas_mas_escuchados %}<div class="py-2 border-bottom">{{ item.artista }} <span class="text-muted">· {{ item.totalReproducciones }}</span></div>{% empty %}<p class="text-muted mb-0">No hay datos.</p>{% endfor %}</div></div></div>
+        <div class="col-lg-6"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Calcular regalías</h2><form method="post" action="{% url 'calcular_regalias' %}">{% csrf_token %}{{ regalia_form.as_p }}<button class="btn btn-streamflow" type="submit">Ejecutar cálculo</button></form></div></div></div>
+        <div class="col-12"><div class="card streamflow-card"><div class="card-body"><h2 class="h5">Historial global reciente</h2>{% for item in historial_global %}<div class="py-2 border-bottom">{{ item.usuario }} <span class="text-muted">· {{ item.cancion }} · {{ item.fechaHora|date:"d/m/Y H:i" }}</span></div>{% empty %}<p class="text-muted mb-0">No hay historial global disponible.</p>{% endfor %}</div></div></div>
+    </div>
+{% else %}
+    <div class="alert alert-info mb-0">No hay reportes disponibles para esta sesión.</div>
+{% endif %}
+{% endblock %}
+

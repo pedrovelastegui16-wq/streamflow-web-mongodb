@@ -1,0 +1,29 @@
+[
+  {
+    "usuarioId": 1,
+    "nombre": "Ana Torres",
+    "email": "ana.torres@streamflow.test",
+    "tipoUsuario": "Usuario",
+    "pais": "Ecuador",
+    "fechaRegistro": "2025-04-01T09:15:00Z",
+    "estado": "Activo"
+  },
+  {
+    "usuarioId": 2,
+    "nombre": "Luis Medina",
+    "email": "luis.medina@streamflow.test",
+    "tipoUsuario": "Creador",
+    "pais": "Colombia",
+    "fechaRegistro": "2025-04-03T14:20:00Z",
+    "estado": "Activo"
+  },
+  {
+    "usuarioId": 3,
+    "nombre": "Camila Perez",
+    "email": "camila.perez@streamflow.test",
+    "tipoUsuario": "Administrador",
+    "pais": "Ecuador",
+    "fechaRegistro": "2025-04-05T11:00:00Z",
+    "estado": "Activo"
+  }
+]

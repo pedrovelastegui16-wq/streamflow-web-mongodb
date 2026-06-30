@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Dashboard Admin | StreamFlow{% endblock %}
+{% block content %}
+<section class="hero-panel mb-4">
+    <div>
+        <h1 class="display-6 mb-2">Panel administrativo</h1>
+        <p class="mb-0 text-muted">Gestiona usuarios, catálogo, pagos, suscripciones y regalías.</p>
+    </div>
+    <a class="btn btn-streamflow" href="{% url 'reportes' %}">Abrir reportes</a>
+</section>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-2"><div class="metric-card"><span>Usuarios</span><strong>{{ stats.usuarios }}</strong></div></div>
+    <div class="col-md-2"><div class="metric-card"><span>Artistas</span><strong>{{ stats.artistas }}</strong></div></div>
+    <div class="col-md-2"><div class="metric-card"><span>Álbumes</span><strong>{{ stats.albumes }}</strong></div></div>
+    <div class="col-md-2"><div class="metric-card"><span>Canciones</span><strong>{{ stats.canciones }}</strong></div></div>
+    <div class="col-md-2"><div class="metric-card"><span>Pagos</span><strong>{{ stats.pagos }}</strong></div></div>
+    <div class="col-md-2"><div class="metric-card"><span>Regalías</span><strong>{{ stats.regalias }}</strong></div></div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h2 class="h5">Usuarios recientes</h2>
+                {% for usuario in recent_users %}
+                    <div class="py-2 border-bottom">
+                        <strong>{{ usuario.nombre }}</strong>
+                        <div class="small text-muted">{{ usuario.tipousuario }} · {{ usuario.email }}</div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">No hay usuarios registrados.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h2 class="h5">Pagos recientes</h2>
+                {% for pago in recent_payments %}
+                    <div class="py-2 border-bottom">
+                        <strong>${{ pago.monto }}</strong>
+                        <div class="small text-muted">{{ pago.suscripcion.usuario.nombre }} · {{ pago.estadopago }}</div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">No hay pagos registrados.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div class="col-12">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <h2 class="h5">Canciones más populares</h2>
+                <div class="table-responsive">
+                    <table class="table align-middle">
+                        <thead><tr><th>Canción</th><th>Artista</th><th>Reproducciones</th></tr></thead>
+                        <tbody>
+                        {% for item in top_canciones %}
+                            <tr>
+                                <td>{{ item.titulo }}</td>
+                                <td>{{ item.artista }}</td>
+                                <td>{{ item.totalReproducciones }}</td>
+                            </tr>
+                        {% empty %}
+                            <tr><td colspan="3" class="text-muted">No hay datos disponibles.</td></tr>
+                        {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

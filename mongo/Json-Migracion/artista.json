@@ -1,0 +1,243 @@
+{
+  "artistas": [
+    {
+      "artistaId": 1,
+      "nombre": "Bad Bunny",
+      "pais": "Puerto Rico",
+      "disqueraId": 4,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 2,
+      "nombre": "Karol G",
+      "pais": "Colombia",
+      "disqueraId": 2,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 3,
+      "nombre": "Feid",
+      "pais": "Colombia",
+      "disqueraId": 2,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 4,
+      "nombre": "Shakira",
+      "pais": "Colombia",
+      "disqueraId": 1,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 5,
+      "nombre": "Drake",
+      "pais": "Canadá",
+      "disqueraId": 8,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 6,
+      "nombre": "Taylor Swift",
+      "pais": "Estados Unidos",
+      "disqueraId": 2,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 7,
+      "nombre": "The Weeknd",
+      "pais": "Canadá",
+      "disqueraId": 8,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 8,
+      "nombre": "Dua Lipa",
+      "pais": "Reino Unido",
+      "disqueraId": 3,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 9,
+      "nombre": "Bizarrap",
+      "pais": "Argentina",
+      "disqueraId": 5,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 10,
+      "nombre": "Mora",
+      "pais": "Puerto Rico",
+      "disqueraId": 4,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 11,
+      "nombre": "Myke Towers",
+      "pais": "Puerto Rico",
+      "disqueraId": 3,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 12,
+      "nombre": "Rauw Alejandro",
+      "pais": "Puerto Rico",
+      "disqueraId": 1,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 13,
+      "nombre": "Anuel AA",
+      "pais": "Puerto Rico",
+      "disqueraId": 6,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 14,
+      "nombre": "J Balvin",
+      "pais": "Colombia",
+      "disqueraId": 2,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 15,
+      "nombre": "Maluma",
+      "pais": "Colombia",
+      "disqueraId": 1,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 16,
+      "nombre": "Ariana Grande",
+      "pais": "Estados Unidos",
+      "disqueraId": 2,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 17,
+      "nombre": "Bruno Mars",
+      "pais": "Estados Unidos",
+      "disqueraId": 3,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 18,
+      "nombre": "Camilo",
+      "pais": "Colombia",
+      "disqueraId": 1,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 19,
+      "nombre": "Sebastian Yatra",
+      "pais": "Colombia",
+      "disqueraId": 2,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 20,
+      "nombre": "Quevedo",
+      "pais": "España",
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 21,
+      "nombre": "Morat",
+      "pais": "Colombia",
+      "disqueraId": 2,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 22,
+      "nombre": "Imagine Dragons",
+      "pais": "Estados Unidos",
+      "disqueraId": 8,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 23,
+      "nombre": "Coldplay",
+      "pais": "Reino Unido",
+      "disqueraId": 3,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 24,
+      "nombre": "Olivia Rodrigo",
+      "pais": "Estados Unidos",
+      "disqueraId": 8,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 25,
+      "nombre": "Rosalia",
+      "pais": "España",
+      "disqueraId": 1,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 26,
+      "nombre": "Nicki Nicole",
+      "pais": "Argentina",
+      "disqueraId": 5,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 27,
+      "nombre": "TINI",
+      "pais": "Argentina",
+      "disqueraId": 5,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 28,
+      "nombre": "Paulo Londra",
+      "pais": "Argentina",
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 29,
+      "nombre": "Mar Rendón",
+      "pais": "Ecuador",
+      "disqueraId": 9,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 30,
+      "nombre": "Daniel Páez",
+      "pais": "Ecuador",
+      "disqueraId": 9,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 31,
+      "nombre": "Camila Herrera",
+      "pais": "Canadá",
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 32,
+      "nombre": "Pepe",
+      "pais": "Ecuador",
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 33,
+      "nombre": "Creador Demo",
+      "pais": "Canadá",
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 34,
+      "nombre": "Ariel Manzano",
+      "pais": "Ecuador",
+      "disqueraId": 11,
+      "estado": "Activo"
+    },
+    {
+      "artistaId": 35,
+      "nombre": "Derick Pupilo",
+      "pais": "Ecuador",
+      "estado": "Activo"
+    }
+  ]
+}

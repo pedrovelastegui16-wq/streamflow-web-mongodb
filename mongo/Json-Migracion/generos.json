@@ -1,0 +1,48 @@
+{
+  "generos": [
+    {
+      "generoId": 6,
+      "nombre": "Bachata"
+    },
+    {
+      "generoId": 9,
+      "nombre": "Balada"
+    },
+    {
+      "generoId": 7,
+      "nombre": "Electrónica"
+    },
+    {
+      "generoId": 8,
+      "nombre": "Hip Hop"
+    },
+    {
+      "generoId": 10,
+      "nombre": "Indie"
+    },
+    {
+      "generoId": 2,
+      "nombre": "Pop Latino"
+    },
+    {
+      "generoId": 1,
+      "nombre": "Reggaeton"
+    },
+    {
+      "generoId": 3,
+      "nombre": "Rock"
+    },
+    {
+      "generoId": 5,
+      "nombre": "Salsa"
+    },
+    {
+      "generoId": 4,
+      "nombre": "Trap"
+    },
+    {
+      "generoId": 11,
+      "nombre": "Urbano Latino"
+    }
+  ]
+}

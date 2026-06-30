@@ -1,0 +1,1049 @@
+{
+  "likes_cancion": [
+    {
+      "usuarioId": 1,
+      "cancionId": 3,
+      "fechaLike": "2026-04-29T15:17:17.137"
+    },
+    {
+      "usuarioId": 1,
+      "cancionId": 7,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 1,
+      "cancionId": 20,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 1,
+      "cancionId": 33,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 1,
+      "cancionId": 46,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaLike": "2026-05-29T00:06:56.460"
+    },
+    {
+      "usuarioId": 2,
+      "cancionId": 14,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 2,
+      "cancionId": 27,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 2,
+      "cancionId": 40,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 2,
+      "cancionId": 53,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 2,
+      "cancionId": 151,
+      "fechaLike": "2026-05-29T01:01:44.290"
+    },
+    {
+      "usuarioId": 3,
+      "cancionId": 21,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 3,
+      "cancionId": 34,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 3,
+      "cancionId": 47,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 3,
+      "cancionId": 60,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 4,
+      "cancionId": 28,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 4,
+      "cancionId": 41,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 4,
+      "cancionId": 54,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 4,
+      "cancionId": 67,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 5,
+      "cancionId": 35,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 5,
+      "cancionId": 48,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 5,
+      "cancionId": 61,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 5,
+      "cancionId": 74,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 6,
+      "cancionId": 42,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 6,
+      "cancionId": 55,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 6,
+      "cancionId": 68,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 6,
+      "cancionId": 81,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 7,
+      "cancionId": 49,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 7,
+      "cancionId": 62,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 7,
+      "cancionId": 75,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 7,
+      "cancionId": 88,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 8,
+      "cancionId": 56,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 8,
+      "cancionId": 69,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 8,
+      "cancionId": 82,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 8,
+      "cancionId": 95,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 9,
+      "cancionId": 63,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 9,
+      "cancionId": 76,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 9,
+      "cancionId": 89,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 9,
+      "cancionId": 102,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 10,
+      "cancionId": 70,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 10,
+      "cancionId": 83,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 10,
+      "cancionId": 96,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 10,
+      "cancionId": 109,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 11,
+      "cancionId": 77,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 11,
+      "cancionId": 90,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 11,
+      "cancionId": 103,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 11,
+      "cancionId": 116,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 12,
+      "cancionId": 84,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 12,
+      "cancionId": 97,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 12,
+      "cancionId": 110,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 12,
+      "cancionId": 123,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 13,
+      "cancionId": 91,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 13,
+      "cancionId": 104,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 13,
+      "cancionId": 117,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 13,
+      "cancionId": 130,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 14,
+      "cancionId": 98,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 14,
+      "cancionId": 111,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 14,
+      "cancionId": 124,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 14,
+      "cancionId": 137,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 15,
+      "cancionId": 105,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 15,
+      "cancionId": 118,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 15,
+      "cancionId": 131,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 15,
+      "cancionId": 144,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 16,
+      "cancionId": 1,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 16,
+      "cancionId": 112,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 16,
+      "cancionId": 125,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 16,
+      "cancionId": 138,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 17,
+      "cancionId": 8,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 17,
+      "cancionId": 119,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 17,
+      "cancionId": 132,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 17,
+      "cancionId": 145,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 18,
+      "cancionId": 2,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 18,
+      "cancionId": 15,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 18,
+      "cancionId": 126,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 18,
+      "cancionId": 139,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 19,
+      "cancionId": 9,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 19,
+      "cancionId": 22,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 19,
+      "cancionId": 133,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 19,
+      "cancionId": 146,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 20,
+      "cancionId": 3,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 20,
+      "cancionId": 16,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 20,
+      "cancionId": 29,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 20,
+      "cancionId": 140,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 21,
+      "cancionId": 10,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 21,
+      "cancionId": 23,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 21,
+      "cancionId": 36,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 21,
+      "cancionId": 147,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 22,
+      "cancionId": 4,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 22,
+      "cancionId": 17,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 22,
+      "cancionId": 30,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 22,
+      "cancionId": 43,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 23,
+      "cancionId": 11,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 23,
+      "cancionId": 24,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 23,
+      "cancionId": 37,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 23,
+      "cancionId": 50,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 24,
+      "cancionId": 18,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 24,
+      "cancionId": 31,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 24,
+      "cancionId": 44,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 24,
+      "cancionId": 57,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 25,
+      "cancionId": 25,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 25,
+      "cancionId": 38,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 25,
+      "cancionId": 51,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 25,
+      "cancionId": 64,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 26,
+      "cancionId": 32,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 26,
+      "cancionId": 45,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 26,
+      "cancionId": 58,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 26,
+      "cancionId": 71,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 27,
+      "cancionId": 39,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 27,
+      "cancionId": 52,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 27,
+      "cancionId": 65,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 27,
+      "cancionId": 78,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 28,
+      "cancionId": 46,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 28,
+      "cancionId": 59,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 28,
+      "cancionId": 72,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 28,
+      "cancionId": 85,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 29,
+      "cancionId": 53,
+      "fechaLike": "2025-04-05T00:00:00"
+    },
+    {
+      "usuarioId": 29,
+      "cancionId": 66,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 29,
+      "cancionId": 79,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 29,
+      "cancionId": 92,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 30,
+      "cancionId": 60,
+      "fechaLike": "2025-04-06T00:00:00"
+    },
+    {
+      "usuarioId": 30,
+      "cancionId": 73,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 30,
+      "cancionId": 86,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 30,
+      "cancionId": 99,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 31,
+      "cancionId": 67,
+      "fechaLike": "2025-04-07T00:00:00"
+    },
+    {
+      "usuarioId": 31,
+      "cancionId": 80,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 31,
+      "cancionId": 93,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 31,
+      "cancionId": 106,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 32,
+      "cancionId": 74,
+      "fechaLike": "2025-04-08T00:00:00"
+    },
+    {
+      "usuarioId": 32,
+      "cancionId": 87,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 32,
+      "cancionId": 100,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 32,
+      "cancionId": 113,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 33,
+      "cancionId": 81,
+      "fechaLike": "2025-04-09T00:00:00"
+    },
+    {
+      "usuarioId": 33,
+      "cancionId": 94,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 33,
+      "cancionId": 107,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 33,
+      "cancionId": 120,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 34,
+      "cancionId": 88,
+      "fechaLike": "2025-04-10T00:00:00"
+    },
+    {
+      "usuarioId": 34,
+      "cancionId": 101,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 34,
+      "cancionId": 114,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 34,
+      "cancionId": 127,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 35,
+      "cancionId": 95,
+      "fechaLike": "2025-04-11T00:00:00"
+    },
+    {
+      "usuarioId": 35,
+      "cancionId": 108,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 35,
+      "cancionId": 121,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 35,
+      "cancionId": 134,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 36,
+      "cancionId": 102,
+      "fechaLike": "2025-04-12T00:00:00"
+    },
+    {
+      "usuarioId": 36,
+      "cancionId": 115,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 36,
+      "cancionId": 128,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 36,
+      "cancionId": 141,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 37,
+      "cancionId": 109,
+      "fechaLike": "2025-04-13T00:00:00"
+    },
+    {
+      "usuarioId": 37,
+      "cancionId": 122,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 37,
+      "cancionId": 135,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 37,
+      "cancionId": 148,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 38,
+      "cancionId": 5,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 38,
+      "cancionId": 116,
+      "fechaLike": "2025-04-14T00:00:00"
+    },
+    {
+      "usuarioId": 38,
+      "cancionId": 129,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 38,
+      "cancionId": 142,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 39,
+      "cancionId": 12,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 39,
+      "cancionId": 123,
+      "fechaLike": "2025-04-15T00:00:00"
+    },
+    {
+      "usuarioId": 39,
+      "cancionId": 136,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 39,
+      "cancionId": 149,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 40,
+      "cancionId": 6,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 40,
+      "cancionId": 19,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 40,
+      "cancionId": 130,
+      "fechaLike": "2025-04-16T00:00:00"
+    },
+    {
+      "usuarioId": 40,
+      "cancionId": 143,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 41,
+      "cancionId": 13,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 41,
+      "cancionId": 26,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 41,
+      "cancionId": 137,
+      "fechaLike": "2025-04-17T00:00:00"
+    },
+    {
+      "usuarioId": 41,
+      "cancionId": 150,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 42,
+      "cancionId": 7,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 42,
+      "cancionId": 20,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 42,
+      "cancionId": 33,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 42,
+      "cancionId": 144,
+      "fechaLike": "2025-04-18T00:00:00"
+    },
+    {
+      "usuarioId": 43,
+      "cancionId": 1,
+      "fechaLike": "2025-04-19T00:00:00"
+    },
+    {
+      "usuarioId": 43,
+      "cancionId": 14,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 43,
+      "cancionId": 27,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 43,
+      "cancionId": 40,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 44,
+      "cancionId": 8,
+      "fechaLike": "2025-04-20T00:00:00"
+    },
+    {
+      "usuarioId": 44,
+      "cancionId": 21,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 44,
+      "cancionId": 34,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 44,
+      "cancionId": 47,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 45,
+      "cancionId": 15,
+      "fechaLike": "2025-04-21T00:00:00"
+    },
+    {
+      "usuarioId": 45,
+      "cancionId": 28,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 45,
+      "cancionId": 41,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 45,
+      "cancionId": 54,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 46,
+      "cancionId": 22,
+      "fechaLike": "2025-04-22T00:00:00"
+    },
+    {
+      "usuarioId": 46,
+      "cancionId": 35,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 46,
+      "cancionId": 48,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 46,
+      "cancionId": 61,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 47,
+      "cancionId": 29,
+      "fechaLike": "2025-04-23T00:00:00"
+    },
+    {
+      "usuarioId": 47,
+      "cancionId": 42,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 47,
+      "cancionId": 55,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 47,
+      "cancionId": 68,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 48,
+      "cancionId": 36,
+      "fechaLike": "2025-04-24T00:00:00"
+    },
+    {
+      "usuarioId": 48,
+      "cancionId": 49,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 48,
+      "cancionId": 62,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 48,
+      "cancionId": 75,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 49,
+      "cancionId": 43,
+      "fechaLike": "2025-04-25T00:00:00"
+    },
+    {
+      "usuarioId": 49,
+      "cancionId": 56,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 49,
+      "cancionId": 69,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 49,
+      "cancionId": 82,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 50,
+      "cancionId": 50,
+      "fechaLike": "2025-04-01T00:00:00"
+    },
+    {
+      "usuarioId": 50,
+      "cancionId": 63,
+      "fechaLike": "2025-04-02T00:00:00"
+    },
+    {
+      "usuarioId": 50,
+      "cancionId": 76,
+      "fechaLike": "2025-04-03T00:00:00"
+    },
+    {
+      "usuarioId": 50,
+      "cancionId": 89,
+      "fechaLike": "2025-04-04T00:00:00"
+    },
+    {
+      "usuarioId": 51,
+      "cancionId": 151,
+      "fechaLike": "2026-05-29T01:11:02.437"
+    },
+    {
+      "usuarioId": 53,
+      "cancionId": 153,
+      "fechaLike": "2026-05-29T02:05:49.987"
+    },
+    {
+      "usuarioId": 53,
+      "cancionId": 154,
+      "fechaLike": "2026-05-29T02:05:49.987"
+    },
+    {
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaLike": "2026-05-29T02:05:49.987"
+    },
+    {
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaLike": "2026-05-29T02:05:49.987"
+    },
+    {
+      "usuarioId": 53,
+      "cancionId": 159,
+      "fechaLike": "2026-05-31T21:52:39.777"
+    }
+  ]
+}

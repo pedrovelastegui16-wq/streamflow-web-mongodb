@@ -1,0 +1,516 @@
+{
+  "pagos": [
+    {
+      "pagoId": 1,
+      "suscripcionId": 1,
+      "monto": 9.99,
+      "fechaPago": "2025-02-02T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 2,
+      "suscripcionId": 2,
+      "monto": 27.99,
+      "fechaPago": "2025-02-03T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 3,
+      "suscripcionId": 3,
+      "monto": 99.99,
+      "fechaPago": "2025-02-04T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 4,
+      "suscripcionId": 4,
+      "monto": 9.99,
+      "fechaPago": "2025-02-05T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 5,
+      "suscripcionId": 5,
+      "monto": 27.99,
+      "fechaPago": "2025-02-06T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 6,
+      "suscripcionId": 6,
+      "monto": 99.99,
+      "fechaPago": "2025-02-07T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 7,
+      "suscripcionId": 7,
+      "monto": 9.99,
+      "fechaPago": "2025-02-08T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 8,
+      "suscripcionId": 8,
+      "monto": 27.99,
+      "fechaPago": "2025-02-09T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 9,
+      "suscripcionId": 9,
+      "monto": 99.99,
+      "fechaPago": "2025-02-10T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 10,
+      "suscripcionId": 10,
+      "monto": 9.99,
+      "fechaPago": "2025-02-11T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 11,
+      "suscripcionId": 11,
+      "monto": 27.99,
+      "fechaPago": "2025-02-12T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 12,
+      "suscripcionId": 12,
+      "monto": 99.99,
+      "fechaPago": "2025-02-13T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 13,
+      "suscripcionId": 13,
+      "monto": 9.99,
+      "fechaPago": "2025-02-14T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 14,
+      "suscripcionId": 14,
+      "monto": 27.99,
+      "fechaPago": "2025-02-15T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 15,
+      "suscripcionId": 15,
+      "monto": 99.99,
+      "fechaPago": "2025-02-16T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 16,
+      "suscripcionId": 16,
+      "monto": 9.99,
+      "fechaPago": "2025-02-17T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 17,
+      "suscripcionId": 17,
+      "monto": 27.99,
+      "fechaPago": "2025-02-18T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 18,
+      "suscripcionId": 18,
+      "monto": 99.99,
+      "fechaPago": "2025-02-19T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 19,
+      "suscripcionId": 19,
+      "monto": 9.99,
+      "fechaPago": "2025-02-20T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 20,
+      "suscripcionId": 20,
+      "monto": 27.99,
+      "fechaPago": "2025-02-21T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 21,
+      "suscripcionId": 21,
+      "monto": 99.99,
+      "fechaPago": "2025-02-22T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 22,
+      "suscripcionId": 22,
+      "monto": 9.99,
+      "fechaPago": "2025-02-23T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 23,
+      "suscripcionId": 23,
+      "monto": 27.99,
+      "fechaPago": "2025-02-24T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 24,
+      "suscripcionId": 24,
+      "monto": 99.99,
+      "fechaPago": "2025-02-25T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 25,
+      "suscripcionId": 25,
+      "monto": 9.99,
+      "fechaPago": "2025-02-26T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 26,
+      "suscripcionId": 26,
+      "monto": 27.99,
+      "fechaPago": "2025-02-27T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 27,
+      "suscripcionId": 27,
+      "monto": 99.99,
+      "fechaPago": "2025-02-28T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 28,
+      "suscripcionId": 28,
+      "monto": 9.99,
+      "fechaPago": "2025-03-01T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 29,
+      "suscripcionId": 29,
+      "monto": 27.99,
+      "fechaPago": "2025-03-02T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 30,
+      "suscripcionId": 30,
+      "monto": 99.99,
+      "fechaPago": "2025-03-03T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 31,
+      "suscripcionId": 31,
+      "monto": 9.99,
+      "fechaPago": "2025-03-04T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 32,
+      "suscripcionId": 32,
+      "monto": 27.99,
+      "fechaPago": "2025-03-05T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 33,
+      "suscripcionId": 33,
+      "monto": 99.99,
+      "fechaPago": "2025-03-06T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 34,
+      "suscripcionId": 34,
+      "monto": 9.99,
+      "fechaPago": "2025-03-07T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 35,
+      "suscripcionId": 35,
+      "monto": 27.99,
+      "fechaPago": "2025-03-08T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 36,
+      "suscripcionId": 36,
+      "monto": 99.99,
+      "fechaPago": "2025-03-09T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 37,
+      "suscripcionId": 37,
+      "monto": 9.99,
+      "fechaPago": "2025-03-10T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 38,
+      "suscripcionId": 38,
+      "monto": 27.99,
+      "fechaPago": "2025-03-11T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 39,
+      "suscripcionId": 39,
+      "monto": 99.99,
+      "fechaPago": "2025-03-12T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 40,
+      "suscripcionId": 40,
+      "monto": 9.99,
+      "fechaPago": "2025-03-13T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 41,
+      "suscripcionId": 41,
+      "monto": 27.99,
+      "fechaPago": "2025-03-14T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 42,
+      "suscripcionId": 42,
+      "monto": 99.99,
+      "fechaPago": "2025-03-15T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 43,
+      "suscripcionId": 43,
+      "monto": 9.99,
+      "fechaPago": "2025-03-16T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 44,
+      "suscripcionId": 44,
+      "monto": 27.99,
+      "fechaPago": "2025-03-17T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 45,
+      "suscripcionId": 45,
+      "monto": 99.99,
+      "fechaPago": "2025-03-18T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 46,
+      "suscripcionId": 46,
+      "monto": 9.99,
+      "fechaPago": "2025-03-19T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Pendiente"
+    },
+    {
+      "pagoId": 47,
+      "suscripcionId": 47,
+      "monto": 27.99,
+      "fechaPago": "2025-03-20T00:00:00",
+      "metodoPago": "Transferencia",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 48,
+      "suscripcionId": 48,
+      "monto": 99.99,
+      "fechaPago": "2025-03-21T00:00:00",
+      "metodoPago": "Debito",
+      "estadoPago": "Reembolsado"
+    },
+    {
+      "pagoId": 49,
+      "suscripcionId": 49,
+      "monto": 9.99,
+      "fechaPago": "2025-03-22T00:00:00",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 50,
+      "suscripcionId": 50,
+      "monto": 27.99,
+      "fechaPago": "2025-03-23T00:00:00",
+      "metodoPago": "PayPal",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 51,
+      "suscripcionId": 1,
+      "monto": 9.99,
+      "fechaPago": "2026-04-29T15:19:00.467",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 52,
+      "suscripcionId": 2,
+      "monto": 9.99,
+      "fechaPago": "2026-04-29T15:19:48.770",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 53,
+      "suscripcionId": 52,
+      "monto": 5.99,
+      "fechaPago": "2026-05-29T05:29:56.650",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 54,
+      "suscripcionId": 52,
+      "monto": 5.99,
+      "fechaPago": "2026-05-29T05:29:59.590",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 55,
+      "suscripcionId": 52,
+      "monto": 20.00,
+      "fechaPago": "2026-05-29T05:30:35.210",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 56,
+      "suscripcionId": 52,
+      "monto": 5.99,
+      "fechaPago": "2026-05-29T06:00:53.630",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 57,
+      "suscripcionId": 2,
+      "monto": 5.99,
+      "fechaPago": "2026-05-29T06:01:21.893",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 58,
+      "suscripcionId": 53,
+      "monto": 49.99,
+      "fechaPago": "2026-05-29T06:06:21.210",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 59,
+      "suscripcionId": 53,
+      "monto": 5.99,
+      "fechaPago": "2026-05-29T01:13:05.147",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 60,
+      "suscripcionId": 53,
+      "monto": 5.99,
+      "fechaPago": "2026-05-29T06:13:13.143",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 61,
+      "suscripcionId": 54,
+      "monto": 9.99,
+      "fechaPago": "2026-05-29T02:05:49.983",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 62,
+      "suscripcionId": 54,
+      "monto": 14.99,
+      "fechaPago": "2026-05-29T03:36:23.463",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Fallido"
+    },
+    {
+      "pagoId": 63,
+      "suscripcionId": 54,
+      "monto": 49.99,
+      "fechaPago": "2026-06-01T02:40:32.307",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    },
+    {
+      "pagoId": 64,
+      "suscripcionId": 54,
+      "monto": 49.99,
+      "fechaPago": "2026-06-01T02:53:12.093",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    }
+  ]
+}

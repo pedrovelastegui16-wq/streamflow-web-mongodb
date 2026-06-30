@@ -1,0 +1,5305 @@
+{
+  "reproducciones": [
+    {
+      "reproduccionId": 1,
+      "usuarioId": 1,
+      "cancionId": 5,
+      "fechaHora": "2025-04-01T08:37:00",
+      "duracionEscuchada": 71,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 2,
+      "usuarioId": 2,
+      "cancionId": 10,
+      "fechaHora": "2025-04-01T09:14:00",
+      "duracionEscuchada": 82,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 3,
+      "usuarioId": 3,
+      "cancionId": 15,
+      "fechaHora": "2025-04-01T09:51:00",
+      "duracionEscuchada": 93,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 4,
+      "usuarioId": 4,
+      "cancionId": 20,
+      "fechaHora": "2025-04-01T10:28:00",
+      "duracionEscuchada": 104,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 5,
+      "usuarioId": 5,
+      "cancionId": 26,
+      "fechaHora": "2025-04-01T11:05:00",
+      "duracionEscuchada": 115,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 6,
+      "usuarioId": 6,
+      "cancionId": 30,
+      "fechaHora": "2025-04-01T11:42:00",
+      "duracionEscuchada": 126,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 7,
+      "usuarioId": 7,
+      "cancionId": 35,
+      "fechaHora": "2025-04-01T12:19:00",
+      "duracionEscuchada": 137,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 8,
+      "usuarioId": 8,
+      "cancionId": 40,
+      "fechaHora": "2025-04-01T12:56:00",
+      "duracionEscuchada": 148,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 9,
+      "usuarioId": 9,
+      "cancionId": 45,
+      "fechaHora": "2025-04-01T13:33:00",
+      "duracionEscuchada": 159,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 10,
+      "usuarioId": 10,
+      "cancionId": 50,
+      "fechaHora": "2025-04-01T14:10:00",
+      "duracionEscuchada": 170,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 11,
+      "usuarioId": 11,
+      "cancionId": 55,
+      "fechaHora": "2025-04-01T14:47:00",
+      "duracionEscuchada": 181,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 12,
+      "usuarioId": 12,
+      "cancionId": 60,
+      "fechaHora": "2025-04-01T15:24:00",
+      "duracionEscuchada": 192,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 13,
+      "usuarioId": 13,
+      "cancionId": 65,
+      "fechaHora": "2025-04-01T16:01:00",
+      "duracionEscuchada": 203,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 14,
+      "usuarioId": 14,
+      "cancionId": 71,
+      "fechaHora": "2025-04-01T16:38:00",
+      "duracionEscuchada": 214,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 15,
+      "usuarioId": 15,
+      "cancionId": 75,
+      "fechaHora": "2025-04-01T17:15:00",
+      "duracionEscuchada": 225,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 16,
+      "usuarioId": 16,
+      "cancionId": 80,
+      "fechaHora": "2025-04-01T17:52:00",
+      "duracionEscuchada": 236,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 17,
+      "usuarioId": 17,
+      "cancionId": 85,
+      "fechaHora": "2025-04-01T18:29:00",
+      "duracionEscuchada": 247,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 18,
+      "usuarioId": 18,
+      "cancionId": 90,
+      "fechaHora": "2025-04-01T19:06:00",
+      "duracionEscuchada": 258,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 19,
+      "usuarioId": 19,
+      "cancionId": 95,
+      "fechaHora": "2025-04-01T19:43:00",
+      "duracionEscuchada": 269,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 20,
+      "usuarioId": 20,
+      "cancionId": 100,
+      "fechaHora": "2025-04-01T20:20:00",
+      "duracionEscuchada": 280,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 21,
+      "usuarioId": 21,
+      "cancionId": 105,
+      "fechaHora": "2025-04-01T20:57:00",
+      "duracionEscuchada": 291,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 22,
+      "usuarioId": 22,
+      "cancionId": 110,
+      "fechaHora": "2025-04-01T21:34:00",
+      "duracionEscuchada": 302,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 23,
+      "usuarioId": 23,
+      "cancionId": 115,
+      "fechaHora": "2025-04-01T22:11:00",
+      "duracionEscuchada": 313,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 24,
+      "usuarioId": 24,
+      "cancionId": 121,
+      "fechaHora": "2025-04-01T22:48:00",
+      "duracionEscuchada": 64,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 25,
+      "usuarioId": 25,
+      "cancionId": 125,
+      "fechaHora": "2025-04-01T23:25:00",
+      "duracionEscuchada": 75,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 26,
+      "usuarioId": 26,
+      "cancionId": 130,
+      "fechaHora": "2025-04-02T00:02:00",
+      "duracionEscuchada": 86,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 27,
+      "usuarioId": 27,
+      "cancionId": 135,
+      "fechaHora": "2025-04-02T00:39:00",
+      "duracionEscuchada": 97,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 28,
+      "usuarioId": 28,
+      "cancionId": 140,
+      "fechaHora": "2025-04-02T01:16:00",
+      "duracionEscuchada": 108,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 29,
+      "usuarioId": 29,
+      "cancionId": 145,
+      "fechaHora": "2025-04-02T01:53:00",
+      "duracionEscuchada": 119,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 30,
+      "usuarioId": 30,
+      "cancionId": 150,
+      "fechaHora": "2025-04-02T02:30:00",
+      "duracionEscuchada": 130,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 31,
+      "usuarioId": 31,
+      "cancionId": 5,
+      "fechaHora": "2025-04-02T03:07:00",
+      "duracionEscuchada": 141,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 32,
+      "usuarioId": 32,
+      "cancionId": 10,
+      "fechaHora": "2025-04-02T03:44:00",
+      "duracionEscuchada": 152,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 33,
+      "usuarioId": 33,
+      "cancionId": 15,
+      "fechaHora": "2025-04-02T04:21:00",
+      "duracionEscuchada": 163,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 34,
+      "usuarioId": 34,
+      "cancionId": 20,
+      "fechaHora": "2025-04-02T04:58:00",
+      "duracionEscuchada": 174,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 35,
+      "usuarioId": 35,
+      "cancionId": 26,
+      "fechaHora": "2025-04-02T05:35:00",
+      "duracionEscuchada": 185,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 36,
+      "usuarioId": 36,
+      "cancionId": 30,
+      "fechaHora": "2025-04-02T06:12:00",
+      "duracionEscuchada": 196,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 37,
+      "usuarioId": 37,
+      "cancionId": 35,
+      "fechaHora": "2025-04-02T06:49:00",
+      "duracionEscuchada": 207,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 38,
+      "usuarioId": 38,
+      "cancionId": 40,
+      "fechaHora": "2025-04-02T07:26:00",
+      "duracionEscuchada": 218,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 39,
+      "usuarioId": 39,
+      "cancionId": 45,
+      "fechaHora": "2025-04-02T08:03:00",
+      "duracionEscuchada": 229,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 40,
+      "usuarioId": 40,
+      "cancionId": 50,
+      "fechaHora": "2025-04-02T08:40:00",
+      "duracionEscuchada": 240,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 41,
+      "usuarioId": 41,
+      "cancionId": 55,
+      "fechaHora": "2025-04-02T09:17:00",
+      "duracionEscuchada": 251,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 42,
+      "usuarioId": 42,
+      "cancionId": 60,
+      "fechaHora": "2025-04-02T09:54:00",
+      "duracionEscuchada": 262,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 43,
+      "usuarioId": 43,
+      "cancionId": 65,
+      "fechaHora": "2025-04-02T10:31:00",
+      "duracionEscuchada": 273,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 44,
+      "usuarioId": 44,
+      "cancionId": 71,
+      "fechaHora": "2025-04-02T11:08:00",
+      "duracionEscuchada": 284,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 45,
+      "usuarioId": 45,
+      "cancionId": 75,
+      "fechaHora": "2025-04-02T11:45:00",
+      "duracionEscuchada": 295,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 46,
+      "usuarioId": 46,
+      "cancionId": 80,
+      "fechaHora": "2025-04-02T12:22:00",
+      "duracionEscuchada": 306,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 47,
+      "usuarioId": 47,
+      "cancionId": 85,
+      "fechaHora": "2025-04-02T12:59:00",
+      "duracionEscuchada": 317,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 48,
+      "usuarioId": 48,
+      "cancionId": 90,
+      "fechaHora": "2025-04-02T13:36:00",
+      "duracionEscuchada": 68,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 49,
+      "usuarioId": 49,
+      "cancionId": 95,
+      "fechaHora": "2025-04-02T14:13:00",
+      "duracionEscuchada": 79,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 50,
+      "usuarioId": 50,
+      "cancionId": 100,
+      "fechaHora": "2025-04-02T14:50:00",
+      "duracionEscuchada": 90,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 51,
+      "usuarioId": 1,
+      "cancionId": 105,
+      "fechaHora": "2025-04-02T15:27:00",
+      "duracionEscuchada": 101,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 52,
+      "usuarioId": 2,
+      "cancionId": 110,
+      "fechaHora": "2025-04-02T16:04:00",
+      "duracionEscuchada": 112,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 53,
+      "usuarioId": 3,
+      "cancionId": 115,
+      "fechaHora": "2025-04-02T16:41:00",
+      "duracionEscuchada": 123,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 54,
+      "usuarioId": 4,
+      "cancionId": 121,
+      "fechaHora": "2025-04-02T17:18:00",
+      "duracionEscuchada": 134,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 55,
+      "usuarioId": 5,
+      "cancionId": 125,
+      "fechaHora": "2025-04-02T17:55:00",
+      "duracionEscuchada": 145,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 56,
+      "usuarioId": 6,
+      "cancionId": 130,
+      "fechaHora": "2025-04-02T18:32:00",
+      "duracionEscuchada": 156,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 57,
+      "usuarioId": 7,
+      "cancionId": 135,
+      "fechaHora": "2025-04-02T19:09:00",
+      "duracionEscuchada": 167,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 58,
+      "usuarioId": 8,
+      "cancionId": 140,
+      "fechaHora": "2025-04-02T19:46:00",
+      "duracionEscuchada": 178,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 59,
+      "usuarioId": 9,
+      "cancionId": 145,
+      "fechaHora": "2025-04-02T20:23:00",
+      "duracionEscuchada": 189,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 60,
+      "usuarioId": 10,
+      "cancionId": 150,
+      "fechaHora": "2025-04-02T21:00:00",
+      "duracionEscuchada": 200,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 61,
+      "usuarioId": 11,
+      "cancionId": 5,
+      "fechaHora": "2025-04-02T21:37:00",
+      "duracionEscuchada": 211,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 62,
+      "usuarioId": 12,
+      "cancionId": 10,
+      "fechaHora": "2025-04-02T22:14:00",
+      "duracionEscuchada": 222,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 63,
+      "usuarioId": 13,
+      "cancionId": 15,
+      "fechaHora": "2025-04-02T22:51:00",
+      "duracionEscuchada": 233,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 64,
+      "usuarioId": 14,
+      "cancionId": 20,
+      "fechaHora": "2025-04-02T23:28:00",
+      "duracionEscuchada": 244,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 65,
+      "usuarioId": 15,
+      "cancionId": 26,
+      "fechaHora": "2025-04-03T00:05:00",
+      "duracionEscuchada": 255,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 66,
+      "usuarioId": 16,
+      "cancionId": 30,
+      "fechaHora": "2025-04-03T00:42:00",
+      "duracionEscuchada": 266,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 67,
+      "usuarioId": 17,
+      "cancionId": 35,
+      "fechaHora": "2025-04-03T01:19:00",
+      "duracionEscuchada": 277,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 68,
+      "usuarioId": 18,
+      "cancionId": 40,
+      "fechaHora": "2025-04-03T01:56:00",
+      "duracionEscuchada": 288,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 69,
+      "usuarioId": 19,
+      "cancionId": 45,
+      "fechaHora": "2025-04-03T02:33:00",
+      "duracionEscuchada": 299,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 70,
+      "usuarioId": 20,
+      "cancionId": 50,
+      "fechaHora": "2025-04-03T03:10:00",
+      "duracionEscuchada": 310,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 71,
+      "usuarioId": 21,
+      "cancionId": 55,
+      "fechaHora": "2025-04-03T03:47:00",
+      "duracionEscuchada": 61,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 72,
+      "usuarioId": 22,
+      "cancionId": 60,
+      "fechaHora": "2025-04-03T04:24:00",
+      "duracionEscuchada": 72,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 73,
+      "usuarioId": 23,
+      "cancionId": 65,
+      "fechaHora": "2025-04-03T05:01:00",
+      "duracionEscuchada": 83,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 74,
+      "usuarioId": 24,
+      "cancionId": 71,
+      "fechaHora": "2025-04-03T05:38:00",
+      "duracionEscuchada": 94,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 75,
+      "usuarioId": 25,
+      "cancionId": 75,
+      "fechaHora": "2025-04-03T06:15:00",
+      "duracionEscuchada": 105,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 76,
+      "usuarioId": 26,
+      "cancionId": 80,
+      "fechaHora": "2025-04-03T06:52:00",
+      "duracionEscuchada": 116,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 77,
+      "usuarioId": 27,
+      "cancionId": 85,
+      "fechaHora": "2025-04-03T07:29:00",
+      "duracionEscuchada": 127,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 78,
+      "usuarioId": 28,
+      "cancionId": 90,
+      "fechaHora": "2025-04-03T08:06:00",
+      "duracionEscuchada": 138,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 79,
+      "usuarioId": 29,
+      "cancionId": 95,
+      "fechaHora": "2025-04-03T08:43:00",
+      "duracionEscuchada": 149,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 80,
+      "usuarioId": 30,
+      "cancionId": 100,
+      "fechaHora": "2025-04-03T09:20:00",
+      "duracionEscuchada": 160,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 81,
+      "usuarioId": 31,
+      "cancionId": 105,
+      "fechaHora": "2025-04-03T09:57:00",
+      "duracionEscuchada": 171,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 82,
+      "usuarioId": 32,
+      "cancionId": 110,
+      "fechaHora": "2025-04-03T10:34:00",
+      "duracionEscuchada": 182,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 83,
+      "usuarioId": 33,
+      "cancionId": 115,
+      "fechaHora": "2025-04-03T11:11:00",
+      "duracionEscuchada": 193,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 84,
+      "usuarioId": 34,
+      "cancionId": 121,
+      "fechaHora": "2025-04-03T11:48:00",
+      "duracionEscuchada": 204,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 85,
+      "usuarioId": 35,
+      "cancionId": 125,
+      "fechaHora": "2025-04-03T12:25:00",
+      "duracionEscuchada": 215,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 86,
+      "usuarioId": 36,
+      "cancionId": 130,
+      "fechaHora": "2025-04-03T13:02:00",
+      "duracionEscuchada": 226,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 87,
+      "usuarioId": 37,
+      "cancionId": 135,
+      "fechaHora": "2025-04-03T13:39:00",
+      "duracionEscuchada": 237,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 88,
+      "usuarioId": 38,
+      "cancionId": 140,
+      "fechaHora": "2025-04-03T14:16:00",
+      "duracionEscuchada": 248,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 89,
+      "usuarioId": 39,
+      "cancionId": 145,
+      "fechaHora": "2025-04-03T14:53:00",
+      "duracionEscuchada": 259,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 90,
+      "usuarioId": 40,
+      "cancionId": 150,
+      "fechaHora": "2025-04-03T15:30:00",
+      "duracionEscuchada": 270,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 91,
+      "usuarioId": 41,
+      "cancionId": 5,
+      "fechaHora": "2025-04-03T16:07:00",
+      "duracionEscuchada": 281,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 92,
+      "usuarioId": 42,
+      "cancionId": 10,
+      "fechaHora": "2025-04-03T16:44:00",
+      "duracionEscuchada": 292,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 93,
+      "usuarioId": 43,
+      "cancionId": 15,
+      "fechaHora": "2025-04-03T17:21:00",
+      "duracionEscuchada": 303,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 94,
+      "usuarioId": 44,
+      "cancionId": 20,
+      "fechaHora": "2025-04-03T17:58:00",
+      "duracionEscuchada": 314,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 95,
+      "usuarioId": 45,
+      "cancionId": 26,
+      "fechaHora": "2025-04-03T18:35:00",
+      "duracionEscuchada": 65,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 96,
+      "usuarioId": 46,
+      "cancionId": 30,
+      "fechaHora": "2025-04-03T19:12:00",
+      "duracionEscuchada": 76,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 97,
+      "usuarioId": 47,
+      "cancionId": 35,
+      "fechaHora": "2025-04-03T19:49:00",
+      "duracionEscuchada": 87,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 98,
+      "usuarioId": 48,
+      "cancionId": 40,
+      "fechaHora": "2025-04-03T20:26:00",
+      "duracionEscuchada": 98,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 99,
+      "usuarioId": 49,
+      "cancionId": 45,
+      "fechaHora": "2025-04-03T21:03:00",
+      "duracionEscuchada": 109,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 100,
+      "usuarioId": 50,
+      "cancionId": 50,
+      "fechaHora": "2025-04-03T21:40:00",
+      "duracionEscuchada": 120,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 101,
+      "usuarioId": 1,
+      "cancionId": 55,
+      "fechaHora": "2025-04-03T22:17:00",
+      "duracionEscuchada": 131,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 102,
+      "usuarioId": 2,
+      "cancionId": 60,
+      "fechaHora": "2025-04-03T22:54:00",
+      "duracionEscuchada": 142,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 103,
+      "usuarioId": 3,
+      "cancionId": 65,
+      "fechaHora": "2025-04-03T23:31:00",
+      "duracionEscuchada": 153,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 104,
+      "usuarioId": 4,
+      "cancionId": 71,
+      "fechaHora": "2025-04-04T00:08:00",
+      "duracionEscuchada": 164,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 105,
+      "usuarioId": 5,
+      "cancionId": 75,
+      "fechaHora": "2025-04-04T00:45:00",
+      "duracionEscuchada": 175,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 106,
+      "usuarioId": 6,
+      "cancionId": 80,
+      "fechaHora": "2025-04-04T01:22:00",
+      "duracionEscuchada": 186,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 107,
+      "usuarioId": 7,
+      "cancionId": 85,
+      "fechaHora": "2025-04-04T01:59:00",
+      "duracionEscuchada": 197,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 108,
+      "usuarioId": 8,
+      "cancionId": 90,
+      "fechaHora": "2025-04-04T02:36:00",
+      "duracionEscuchada": 208,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 109,
+      "usuarioId": 9,
+      "cancionId": 95,
+      "fechaHora": "2025-04-04T03:13:00",
+      "duracionEscuchada": 219,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 110,
+      "usuarioId": 10,
+      "cancionId": 100,
+      "fechaHora": "2025-04-04T03:50:00",
+      "duracionEscuchada": 230,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 111,
+      "usuarioId": 11,
+      "cancionId": 105,
+      "fechaHora": "2025-04-04T04:27:00",
+      "duracionEscuchada": 241,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 112,
+      "usuarioId": 12,
+      "cancionId": 110,
+      "fechaHora": "2025-04-04T05:04:00",
+      "duracionEscuchada": 252,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 113,
+      "usuarioId": 13,
+      "cancionId": 115,
+      "fechaHora": "2025-04-04T05:41:00",
+      "duracionEscuchada": 263,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 114,
+      "usuarioId": 14,
+      "cancionId": 121,
+      "fechaHora": "2025-04-04T06:18:00",
+      "duracionEscuchada": 274,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 115,
+      "usuarioId": 15,
+      "cancionId": 125,
+      "fechaHora": "2025-04-04T06:55:00",
+      "duracionEscuchada": 285,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 116,
+      "usuarioId": 16,
+      "cancionId": 130,
+      "fechaHora": "2025-04-04T07:32:00",
+      "duracionEscuchada": 296,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 117,
+      "usuarioId": 17,
+      "cancionId": 135,
+      "fechaHora": "2025-04-04T08:09:00",
+      "duracionEscuchada": 307,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 118,
+      "usuarioId": 18,
+      "cancionId": 140,
+      "fechaHora": "2025-04-04T08:46:00",
+      "duracionEscuchada": 318,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 119,
+      "usuarioId": 19,
+      "cancionId": 145,
+      "fechaHora": "2025-04-04T09:23:00",
+      "duracionEscuchada": 69,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 120,
+      "usuarioId": 20,
+      "cancionId": 150,
+      "fechaHora": "2025-04-04T10:00:00",
+      "duracionEscuchada": 80,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 121,
+      "usuarioId": 21,
+      "cancionId": 5,
+      "fechaHora": "2025-04-04T10:37:00",
+      "duracionEscuchada": 91,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 122,
+      "usuarioId": 22,
+      "cancionId": 10,
+      "fechaHora": "2025-04-04T11:14:00",
+      "duracionEscuchada": 102,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 123,
+      "usuarioId": 23,
+      "cancionId": 15,
+      "fechaHora": "2025-04-04T11:51:00",
+      "duracionEscuchada": 113,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 124,
+      "usuarioId": 24,
+      "cancionId": 20,
+      "fechaHora": "2025-04-04T12:28:00",
+      "duracionEscuchada": 124,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 125,
+      "usuarioId": 25,
+      "cancionId": 26,
+      "fechaHora": "2025-04-04T13:05:00",
+      "duracionEscuchada": 135,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 126,
+      "usuarioId": 26,
+      "cancionId": 30,
+      "fechaHora": "2025-04-04T13:42:00",
+      "duracionEscuchada": 146,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 127,
+      "usuarioId": 27,
+      "cancionId": 35,
+      "fechaHora": "2025-04-04T14:19:00",
+      "duracionEscuchada": 157,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 128,
+      "usuarioId": 28,
+      "cancionId": 40,
+      "fechaHora": "2025-04-04T14:56:00",
+      "duracionEscuchada": 168,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 129,
+      "usuarioId": 29,
+      "cancionId": 45,
+      "fechaHora": "2025-04-04T15:33:00",
+      "duracionEscuchada": 179,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 130,
+      "usuarioId": 30,
+      "cancionId": 50,
+      "fechaHora": "2025-04-04T16:10:00",
+      "duracionEscuchada": 190,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 131,
+      "usuarioId": 31,
+      "cancionId": 55,
+      "fechaHora": "2025-04-04T16:47:00",
+      "duracionEscuchada": 201,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 132,
+      "usuarioId": 32,
+      "cancionId": 60,
+      "fechaHora": "2025-04-04T17:24:00",
+      "duracionEscuchada": 212,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 133,
+      "usuarioId": 33,
+      "cancionId": 65,
+      "fechaHora": "2025-04-04T18:01:00",
+      "duracionEscuchada": 223,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 134,
+      "usuarioId": 34,
+      "cancionId": 71,
+      "fechaHora": "2025-04-04T18:38:00",
+      "duracionEscuchada": 234,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 135,
+      "usuarioId": 35,
+      "cancionId": 75,
+      "fechaHora": "2025-04-04T19:15:00",
+      "duracionEscuchada": 245,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 136,
+      "usuarioId": 36,
+      "cancionId": 80,
+      "fechaHora": "2025-04-04T19:52:00",
+      "duracionEscuchada": 256,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 137,
+      "usuarioId": 37,
+      "cancionId": 85,
+      "fechaHora": "2025-04-04T20:29:00",
+      "duracionEscuchada": 267,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 138,
+      "usuarioId": 38,
+      "cancionId": 90,
+      "fechaHora": "2025-04-04T21:06:00",
+      "duracionEscuchada": 278,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 139,
+      "usuarioId": 39,
+      "cancionId": 95,
+      "fechaHora": "2025-04-04T21:43:00",
+      "duracionEscuchada": 289,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 140,
+      "usuarioId": 40,
+      "cancionId": 100,
+      "fechaHora": "2025-04-04T22:20:00",
+      "duracionEscuchada": 300,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 141,
+      "usuarioId": 41,
+      "cancionId": 105,
+      "fechaHora": "2025-04-04T22:57:00",
+      "duracionEscuchada": 311,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 142,
+      "usuarioId": 42,
+      "cancionId": 110,
+      "fechaHora": "2025-04-04T23:34:00",
+      "duracionEscuchada": 62,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 143,
+      "usuarioId": 43,
+      "cancionId": 115,
+      "fechaHora": "2025-04-05T00:11:00",
+      "duracionEscuchada": 73,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 144,
+      "usuarioId": 44,
+      "cancionId": 121,
+      "fechaHora": "2025-04-05T00:48:00",
+      "duracionEscuchada": 84,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 145,
+      "usuarioId": 45,
+      "cancionId": 125,
+      "fechaHora": "2025-04-05T01:25:00",
+      "duracionEscuchada": 95,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 146,
+      "usuarioId": 46,
+      "cancionId": 130,
+      "fechaHora": "2025-04-05T02:02:00",
+      "duracionEscuchada": 106,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 147,
+      "usuarioId": 47,
+      "cancionId": 135,
+      "fechaHora": "2025-04-05T02:39:00",
+      "duracionEscuchada": 117,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 148,
+      "usuarioId": 48,
+      "cancionId": 140,
+      "fechaHora": "2025-04-05T03:16:00",
+      "duracionEscuchada": 128,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 149,
+      "usuarioId": 49,
+      "cancionId": 145,
+      "fechaHora": "2025-04-05T03:53:00",
+      "duracionEscuchada": 139,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 150,
+      "usuarioId": 50,
+      "cancionId": 150,
+      "fechaHora": "2025-04-05T04:30:00",
+      "duracionEscuchada": 150,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 151,
+      "usuarioId": 1,
+      "cancionId": 5,
+      "fechaHora": "2025-04-05T05:07:00",
+      "duracionEscuchada": 161,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 152,
+      "usuarioId": 2,
+      "cancionId": 10,
+      "fechaHora": "2025-04-05T05:44:00",
+      "duracionEscuchada": 172,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 153,
+      "usuarioId": 3,
+      "cancionId": 15,
+      "fechaHora": "2025-04-05T06:21:00",
+      "duracionEscuchada": 183,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 154,
+      "usuarioId": 4,
+      "cancionId": 20,
+      "fechaHora": "2025-04-05T06:58:00",
+      "duracionEscuchada": 194,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 155,
+      "usuarioId": 5,
+      "cancionId": 26,
+      "fechaHora": "2025-04-05T07:35:00",
+      "duracionEscuchada": 205,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 156,
+      "usuarioId": 6,
+      "cancionId": 30,
+      "fechaHora": "2025-04-05T08:12:00",
+      "duracionEscuchada": 216,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 157,
+      "usuarioId": 7,
+      "cancionId": 35,
+      "fechaHora": "2025-04-05T08:49:00",
+      "duracionEscuchada": 227,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 158,
+      "usuarioId": 8,
+      "cancionId": 40,
+      "fechaHora": "2025-04-05T09:26:00",
+      "duracionEscuchada": 238,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 159,
+      "usuarioId": 9,
+      "cancionId": 45,
+      "fechaHora": "2025-04-05T10:03:00",
+      "duracionEscuchada": 249,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 160,
+      "usuarioId": 10,
+      "cancionId": 50,
+      "fechaHora": "2025-04-05T10:40:00",
+      "duracionEscuchada": 260,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 161,
+      "usuarioId": 11,
+      "cancionId": 55,
+      "fechaHora": "2025-04-05T11:17:00",
+      "duracionEscuchada": 271,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 162,
+      "usuarioId": 12,
+      "cancionId": 60,
+      "fechaHora": "2025-04-05T11:54:00",
+      "duracionEscuchada": 282,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 163,
+      "usuarioId": 13,
+      "cancionId": 65,
+      "fechaHora": "2025-04-05T12:31:00",
+      "duracionEscuchada": 293,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 164,
+      "usuarioId": 14,
+      "cancionId": 71,
+      "fechaHora": "2025-04-05T13:08:00",
+      "duracionEscuchada": 304,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 165,
+      "usuarioId": 15,
+      "cancionId": 75,
+      "fechaHora": "2025-04-05T13:45:00",
+      "duracionEscuchada": 315,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 166,
+      "usuarioId": 16,
+      "cancionId": 80,
+      "fechaHora": "2025-04-05T14:22:00",
+      "duracionEscuchada": 66,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 167,
+      "usuarioId": 17,
+      "cancionId": 85,
+      "fechaHora": "2025-04-05T14:59:00",
+      "duracionEscuchada": 77,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 168,
+      "usuarioId": 18,
+      "cancionId": 90,
+      "fechaHora": "2025-04-05T15:36:00",
+      "duracionEscuchada": 88,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 169,
+      "usuarioId": 19,
+      "cancionId": 95,
+      "fechaHora": "2025-04-05T16:13:00",
+      "duracionEscuchada": 99,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 170,
+      "usuarioId": 20,
+      "cancionId": 100,
+      "fechaHora": "2025-04-05T16:50:00",
+      "duracionEscuchada": 110,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 171,
+      "usuarioId": 21,
+      "cancionId": 105,
+      "fechaHora": "2025-04-05T17:27:00",
+      "duracionEscuchada": 121,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 172,
+      "usuarioId": 22,
+      "cancionId": 110,
+      "fechaHora": "2025-04-05T18:04:00",
+      "duracionEscuchada": 132,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 173,
+      "usuarioId": 23,
+      "cancionId": 115,
+      "fechaHora": "2025-04-05T18:41:00",
+      "duracionEscuchada": 143,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 174,
+      "usuarioId": 24,
+      "cancionId": 121,
+      "fechaHora": "2025-04-05T19:18:00",
+      "duracionEscuchada": 154,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 175,
+      "usuarioId": 25,
+      "cancionId": 125,
+      "fechaHora": "2025-04-05T19:55:00",
+      "duracionEscuchada": 165,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 176,
+      "usuarioId": 26,
+      "cancionId": 130,
+      "fechaHora": "2025-04-05T20:32:00",
+      "duracionEscuchada": 176,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 177,
+      "usuarioId": 27,
+      "cancionId": 135,
+      "fechaHora": "2025-04-05T21:09:00",
+      "duracionEscuchada": 187,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 178,
+      "usuarioId": 28,
+      "cancionId": 140,
+      "fechaHora": "2025-04-05T21:46:00",
+      "duracionEscuchada": 198,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 179,
+      "usuarioId": 29,
+      "cancionId": 145,
+      "fechaHora": "2025-04-05T22:23:00",
+      "duracionEscuchada": 209,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 180,
+      "usuarioId": 30,
+      "cancionId": 150,
+      "fechaHora": "2025-04-05T23:00:00",
+      "duracionEscuchada": 220,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 181,
+      "usuarioId": 31,
+      "cancionId": 5,
+      "fechaHora": "2025-04-05T23:37:00",
+      "duracionEscuchada": 231,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 182,
+      "usuarioId": 32,
+      "cancionId": 10,
+      "fechaHora": "2025-04-06T00:14:00",
+      "duracionEscuchada": 242,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 183,
+      "usuarioId": 33,
+      "cancionId": 15,
+      "fechaHora": "2025-04-06T00:51:00",
+      "duracionEscuchada": 253,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 184,
+      "usuarioId": 34,
+      "cancionId": 20,
+      "fechaHora": "2025-04-06T01:28:00",
+      "duracionEscuchada": 264,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 185,
+      "usuarioId": 35,
+      "cancionId": 26,
+      "fechaHora": "2025-04-06T02:05:00",
+      "duracionEscuchada": 275,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 186,
+      "usuarioId": 36,
+      "cancionId": 30,
+      "fechaHora": "2025-04-06T02:42:00",
+      "duracionEscuchada": 286,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 187,
+      "usuarioId": 37,
+      "cancionId": 35,
+      "fechaHora": "2025-04-06T03:19:00",
+      "duracionEscuchada": 297,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 188,
+      "usuarioId": 38,
+      "cancionId": 40,
+      "fechaHora": "2025-04-06T03:56:00",
+      "duracionEscuchada": 308,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 189,
+      "usuarioId": 39,
+      "cancionId": 45,
+      "fechaHora": "2025-04-06T04:33:00",
+      "duracionEscuchada": 319,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 190,
+      "usuarioId": 40,
+      "cancionId": 50,
+      "fechaHora": "2025-04-06T05:10:00",
+      "duracionEscuchada": 70,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 191,
+      "usuarioId": 41,
+      "cancionId": 55,
+      "fechaHora": "2025-04-06T05:47:00",
+      "duracionEscuchada": 81,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 192,
+      "usuarioId": 42,
+      "cancionId": 60,
+      "fechaHora": "2025-04-06T06:24:00",
+      "duracionEscuchada": 92,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 193,
+      "usuarioId": 43,
+      "cancionId": 65,
+      "fechaHora": "2025-04-06T07:01:00",
+      "duracionEscuchada": 103,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 194,
+      "usuarioId": 44,
+      "cancionId": 71,
+      "fechaHora": "2025-04-06T07:38:00",
+      "duracionEscuchada": 114,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 195,
+      "usuarioId": 45,
+      "cancionId": 75,
+      "fechaHora": "2025-04-06T08:15:00",
+      "duracionEscuchada": 125,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 196,
+      "usuarioId": 46,
+      "cancionId": 80,
+      "fechaHora": "2025-04-06T08:52:00",
+      "duracionEscuchada": 136,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 197,
+      "usuarioId": 47,
+      "cancionId": 85,
+      "fechaHora": "2025-04-06T09:29:00",
+      "duracionEscuchada": 147,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 198,
+      "usuarioId": 48,
+      "cancionId": 90,
+      "fechaHora": "2025-04-06T10:06:00",
+      "duracionEscuchada": 158,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 199,
+      "usuarioId": 49,
+      "cancionId": 95,
+      "fechaHora": "2025-04-06T10:43:00",
+      "duracionEscuchada": 169,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 200,
+      "usuarioId": 50,
+      "cancionId": 100,
+      "fechaHora": "2025-04-06T11:20:00",
+      "duracionEscuchada": 180,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 201,
+      "usuarioId": 1,
+      "cancionId": 105,
+      "fechaHora": "2025-04-06T11:57:00",
+      "duracionEscuchada": 191,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 202,
+      "usuarioId": 2,
+      "cancionId": 110,
+      "fechaHora": "2025-04-06T12:34:00",
+      "duracionEscuchada": 202,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 203,
+      "usuarioId": 3,
+      "cancionId": 115,
+      "fechaHora": "2025-04-06T13:11:00",
+      "duracionEscuchada": 213,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 204,
+      "usuarioId": 4,
+      "cancionId": 121,
+      "fechaHora": "2025-04-06T13:48:00",
+      "duracionEscuchada": 224,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 205,
+      "usuarioId": 5,
+      "cancionId": 125,
+      "fechaHora": "2025-04-06T14:25:00",
+      "duracionEscuchada": 235,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 206,
+      "usuarioId": 6,
+      "cancionId": 130,
+      "fechaHora": "2025-04-06T15:02:00",
+      "duracionEscuchada": 246,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 207,
+      "usuarioId": 7,
+      "cancionId": 135,
+      "fechaHora": "2025-04-06T15:39:00",
+      "duracionEscuchada": 257,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 208,
+      "usuarioId": 8,
+      "cancionId": 140,
+      "fechaHora": "2025-04-06T16:16:00",
+      "duracionEscuchada": 268,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 209,
+      "usuarioId": 9,
+      "cancionId": 145,
+      "fechaHora": "2025-04-06T16:53:00",
+      "duracionEscuchada": 279,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 210,
+      "usuarioId": 10,
+      "cancionId": 150,
+      "fechaHora": "2025-04-06T17:30:00",
+      "duracionEscuchada": 290,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 211,
+      "usuarioId": 11,
+      "cancionId": 5,
+      "fechaHora": "2025-04-06T18:07:00",
+      "duracionEscuchada": 301,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 212,
+      "usuarioId": 12,
+      "cancionId": 10,
+      "fechaHora": "2025-04-06T18:44:00",
+      "duracionEscuchada": 312,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 213,
+      "usuarioId": 13,
+      "cancionId": 15,
+      "fechaHora": "2025-04-06T19:21:00",
+      "duracionEscuchada": 63,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 214,
+      "usuarioId": 14,
+      "cancionId": 20,
+      "fechaHora": "2025-04-06T19:58:00",
+      "duracionEscuchada": 74,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 215,
+      "usuarioId": 15,
+      "cancionId": 26,
+      "fechaHora": "2025-04-06T20:35:00",
+      "duracionEscuchada": 85,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 216,
+      "usuarioId": 16,
+      "cancionId": 30,
+      "fechaHora": "2025-04-06T21:12:00",
+      "duracionEscuchada": 96,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 217,
+      "usuarioId": 17,
+      "cancionId": 35,
+      "fechaHora": "2025-04-06T21:49:00",
+      "duracionEscuchada": 107,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 218,
+      "usuarioId": 18,
+      "cancionId": 40,
+      "fechaHora": "2025-04-06T22:26:00",
+      "duracionEscuchada": 118,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 219,
+      "usuarioId": 19,
+      "cancionId": 45,
+      "fechaHora": "2025-04-06T23:03:00",
+      "duracionEscuchada": 129,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 220,
+      "usuarioId": 20,
+      "cancionId": 50,
+      "fechaHora": "2025-04-06T23:40:00",
+      "duracionEscuchada": 140,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 221,
+      "usuarioId": 21,
+      "cancionId": 55,
+      "fechaHora": "2025-04-07T00:17:00",
+      "duracionEscuchada": 151,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 222,
+      "usuarioId": 22,
+      "cancionId": 60,
+      "fechaHora": "2025-04-07T00:54:00",
+      "duracionEscuchada": 162,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 223,
+      "usuarioId": 23,
+      "cancionId": 65,
+      "fechaHora": "2025-04-07T01:31:00",
+      "duracionEscuchada": 173,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 224,
+      "usuarioId": 24,
+      "cancionId": 71,
+      "fechaHora": "2025-04-07T02:08:00",
+      "duracionEscuchada": 184,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 225,
+      "usuarioId": 25,
+      "cancionId": 75,
+      "fechaHora": "2025-04-07T02:45:00",
+      "duracionEscuchada": 195,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 226,
+      "usuarioId": 26,
+      "cancionId": 80,
+      "fechaHora": "2025-04-07T03:22:00",
+      "duracionEscuchada": 206,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 227,
+      "usuarioId": 27,
+      "cancionId": 85,
+      "fechaHora": "2025-04-07T03:59:00",
+      "duracionEscuchada": 217,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 228,
+      "usuarioId": 28,
+      "cancionId": 90,
+      "fechaHora": "2025-04-07T04:36:00",
+      "duracionEscuchada": 228,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 229,
+      "usuarioId": 29,
+      "cancionId": 95,
+      "fechaHora": "2025-04-07T05:13:00",
+      "duracionEscuchada": 239,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 230,
+      "usuarioId": 30,
+      "cancionId": 100,
+      "fechaHora": "2025-04-07T05:50:00",
+      "duracionEscuchada": 250,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 231,
+      "usuarioId": 31,
+      "cancionId": 105,
+      "fechaHora": "2025-04-07T06:27:00",
+      "duracionEscuchada": 261,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 232,
+      "usuarioId": 32,
+      "cancionId": 110,
+      "fechaHora": "2025-04-07T07:04:00",
+      "duracionEscuchada": 272,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 233,
+      "usuarioId": 33,
+      "cancionId": 115,
+      "fechaHora": "2025-04-07T07:41:00",
+      "duracionEscuchada": 283,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 234,
+      "usuarioId": 34,
+      "cancionId": 121,
+      "fechaHora": "2025-04-07T08:18:00",
+      "duracionEscuchada": 294,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 235,
+      "usuarioId": 35,
+      "cancionId": 125,
+      "fechaHora": "2025-04-07T08:55:00",
+      "duracionEscuchada": 305,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 236,
+      "usuarioId": 36,
+      "cancionId": 130,
+      "fechaHora": "2025-04-07T09:32:00",
+      "duracionEscuchada": 316,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 237,
+      "usuarioId": 37,
+      "cancionId": 135,
+      "fechaHora": "2025-04-07T10:09:00",
+      "duracionEscuchada": 67,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 238,
+      "usuarioId": 38,
+      "cancionId": 140,
+      "fechaHora": "2025-04-07T10:46:00",
+      "duracionEscuchada": 78,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 239,
+      "usuarioId": 39,
+      "cancionId": 145,
+      "fechaHora": "2025-04-07T11:23:00",
+      "duracionEscuchada": 89,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 240,
+      "usuarioId": 40,
+      "cancionId": 150,
+      "fechaHora": "2025-04-07T12:00:00",
+      "duracionEscuchada": 100,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 241,
+      "usuarioId": 41,
+      "cancionId": 5,
+      "fechaHora": "2025-04-07T12:37:00",
+      "duracionEscuchada": 111,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 242,
+      "usuarioId": 42,
+      "cancionId": 10,
+      "fechaHora": "2025-04-07T13:14:00",
+      "duracionEscuchada": 122,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 243,
+      "usuarioId": 43,
+      "cancionId": 15,
+      "fechaHora": "2025-04-07T13:51:00",
+      "duracionEscuchada": 133,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 244,
+      "usuarioId": 44,
+      "cancionId": 20,
+      "fechaHora": "2025-04-07T14:28:00",
+      "duracionEscuchada": 144,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 245,
+      "usuarioId": 45,
+      "cancionId": 26,
+      "fechaHora": "2025-04-07T15:05:00",
+      "duracionEscuchada": 155,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 246,
+      "usuarioId": 46,
+      "cancionId": 30,
+      "fechaHora": "2025-04-07T15:42:00",
+      "duracionEscuchada": 166,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 247,
+      "usuarioId": 47,
+      "cancionId": 35,
+      "fechaHora": "2025-04-07T16:19:00",
+      "duracionEscuchada": 177,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 248,
+      "usuarioId": 48,
+      "cancionId": 40,
+      "fechaHora": "2025-04-07T16:56:00",
+      "duracionEscuchada": 188,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 249,
+      "usuarioId": 49,
+      "cancionId": 45,
+      "fechaHora": "2025-04-07T17:33:00",
+      "duracionEscuchada": 199,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 250,
+      "usuarioId": 50,
+      "cancionId": 50,
+      "fechaHora": "2025-04-07T18:10:00",
+      "duracionEscuchada": 210,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 251,
+      "usuarioId": 1,
+      "cancionId": 55,
+      "fechaHora": "2025-04-07T18:47:00",
+      "duracionEscuchada": 221,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 252,
+      "usuarioId": 2,
+      "cancionId": 60,
+      "fechaHora": "2025-04-07T19:24:00",
+      "duracionEscuchada": 232,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 253,
+      "usuarioId": 3,
+      "cancionId": 65,
+      "fechaHora": "2025-04-07T20:01:00",
+      "duracionEscuchada": 243,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 254,
+      "usuarioId": 4,
+      "cancionId": 71,
+      "fechaHora": "2025-04-07T20:38:00",
+      "duracionEscuchada": 254,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 255,
+      "usuarioId": 5,
+      "cancionId": 75,
+      "fechaHora": "2025-04-07T21:15:00",
+      "duracionEscuchada": 265,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 256,
+      "usuarioId": 6,
+      "cancionId": 80,
+      "fechaHora": "2025-04-07T21:52:00",
+      "duracionEscuchada": 276,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 257,
+      "usuarioId": 7,
+      "cancionId": 85,
+      "fechaHora": "2025-04-07T22:29:00",
+      "duracionEscuchada": 287,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 258,
+      "usuarioId": 8,
+      "cancionId": 90,
+      "fechaHora": "2025-04-07T23:06:00",
+      "duracionEscuchada": 298,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 259,
+      "usuarioId": 9,
+      "cancionId": 95,
+      "fechaHora": "2025-04-07T23:43:00",
+      "duracionEscuchada": 309,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 260,
+      "usuarioId": 10,
+      "cancionId": 100,
+      "fechaHora": "2025-04-08T00:20:00",
+      "duracionEscuchada": 60,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 261,
+      "usuarioId": 11,
+      "cancionId": 105,
+      "fechaHora": "2025-04-08T00:57:00",
+      "duracionEscuchada": 71,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 262,
+      "usuarioId": 12,
+      "cancionId": 110,
+      "fechaHora": "2025-04-08T01:34:00",
+      "duracionEscuchada": 82,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 263,
+      "usuarioId": 13,
+      "cancionId": 115,
+      "fechaHora": "2025-04-08T02:11:00",
+      "duracionEscuchada": 93,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 264,
+      "usuarioId": 14,
+      "cancionId": 121,
+      "fechaHora": "2025-04-08T02:48:00",
+      "duracionEscuchada": 104,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 265,
+      "usuarioId": 15,
+      "cancionId": 125,
+      "fechaHora": "2025-04-08T03:25:00",
+      "duracionEscuchada": 115,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 266,
+      "usuarioId": 16,
+      "cancionId": 130,
+      "fechaHora": "2025-04-08T04:02:00",
+      "duracionEscuchada": 126,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 267,
+      "usuarioId": 17,
+      "cancionId": 135,
+      "fechaHora": "2025-04-08T04:39:00",
+      "duracionEscuchada": 137,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 268,
+      "usuarioId": 18,
+      "cancionId": 140,
+      "fechaHora": "2025-04-08T05:16:00",
+      "duracionEscuchada": 148,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 269,
+      "usuarioId": 19,
+      "cancionId": 145,
+      "fechaHora": "2025-04-08T05:53:00",
+      "duracionEscuchada": 159,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 270,
+      "usuarioId": 20,
+      "cancionId": 150,
+      "fechaHora": "2025-04-08T06:30:00",
+      "duracionEscuchada": 170,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 271,
+      "usuarioId": 21,
+      "cancionId": 5,
+      "fechaHora": "2025-04-08T07:07:00",
+      "duracionEscuchada": 181,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 272,
+      "usuarioId": 22,
+      "cancionId": 10,
+      "fechaHora": "2025-04-08T07:44:00",
+      "duracionEscuchada": 192,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 273,
+      "usuarioId": 23,
+      "cancionId": 15,
+      "fechaHora": "2025-04-08T08:21:00",
+      "duracionEscuchada": 203,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 274,
+      "usuarioId": 24,
+      "cancionId": 20,
+      "fechaHora": "2025-04-08T08:58:00",
+      "duracionEscuchada": 214,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 275,
+      "usuarioId": 25,
+      "cancionId": 26,
+      "fechaHora": "2025-04-08T09:35:00",
+      "duracionEscuchada": 225,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 276,
+      "usuarioId": 26,
+      "cancionId": 30,
+      "fechaHora": "2025-04-08T10:12:00",
+      "duracionEscuchada": 236,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 277,
+      "usuarioId": 27,
+      "cancionId": 35,
+      "fechaHora": "2025-04-08T10:49:00",
+      "duracionEscuchada": 247,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 278,
+      "usuarioId": 28,
+      "cancionId": 40,
+      "fechaHora": "2025-04-08T11:26:00",
+      "duracionEscuchada": 258,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 279,
+      "usuarioId": 29,
+      "cancionId": 45,
+      "fechaHora": "2025-04-08T12:03:00",
+      "duracionEscuchada": 269,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 280,
+      "usuarioId": 30,
+      "cancionId": 50,
+      "fechaHora": "2025-04-08T12:40:00",
+      "duracionEscuchada": 280,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 281,
+      "usuarioId": 31,
+      "cancionId": 55,
+      "fechaHora": "2025-04-08T13:17:00",
+      "duracionEscuchada": 291,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 282,
+      "usuarioId": 32,
+      "cancionId": 60,
+      "fechaHora": "2025-04-08T13:54:00",
+      "duracionEscuchada": 302,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 283,
+      "usuarioId": 33,
+      "cancionId": 65,
+      "fechaHora": "2025-04-08T14:31:00",
+      "duracionEscuchada": 313,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 284,
+      "usuarioId": 34,
+      "cancionId": 71,
+      "fechaHora": "2025-04-08T15:08:00",
+      "duracionEscuchada": 64,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 285,
+      "usuarioId": 35,
+      "cancionId": 75,
+      "fechaHora": "2025-04-08T15:45:00",
+      "duracionEscuchada": 75,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 286,
+      "usuarioId": 36,
+      "cancionId": 80,
+      "fechaHora": "2025-04-08T16:22:00",
+      "duracionEscuchada": 86,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 287,
+      "usuarioId": 37,
+      "cancionId": 85,
+      "fechaHora": "2025-04-08T16:59:00",
+      "duracionEscuchada": 97,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 288,
+      "usuarioId": 38,
+      "cancionId": 90,
+      "fechaHora": "2025-04-08T17:36:00",
+      "duracionEscuchada": 108,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 289,
+      "usuarioId": 39,
+      "cancionId": 95,
+      "fechaHora": "2025-04-08T18:13:00",
+      "duracionEscuchada": 119,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 290,
+      "usuarioId": 40,
+      "cancionId": 100,
+      "fechaHora": "2025-04-08T18:50:00",
+      "duracionEscuchada": 130,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 291,
+      "usuarioId": 41,
+      "cancionId": 105,
+      "fechaHora": "2025-04-08T19:27:00",
+      "duracionEscuchada": 141,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 292,
+      "usuarioId": 42,
+      "cancionId": 110,
+      "fechaHora": "2025-04-08T20:04:00",
+      "duracionEscuchada": 152,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 293,
+      "usuarioId": 43,
+      "cancionId": 115,
+      "fechaHora": "2025-04-08T20:41:00",
+      "duracionEscuchada": 163,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 294,
+      "usuarioId": 44,
+      "cancionId": 121,
+      "fechaHora": "2025-04-08T21:18:00",
+      "duracionEscuchada": 174,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 295,
+      "usuarioId": 45,
+      "cancionId": 125,
+      "fechaHora": "2025-04-08T21:55:00",
+      "duracionEscuchada": 185,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 296,
+      "usuarioId": 46,
+      "cancionId": 130,
+      "fechaHora": "2025-04-08T22:32:00",
+      "duracionEscuchada": 196,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 297,
+      "usuarioId": 47,
+      "cancionId": 135,
+      "fechaHora": "2025-04-08T23:09:00",
+      "duracionEscuchada": 207,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 298,
+      "usuarioId": 48,
+      "cancionId": 140,
+      "fechaHora": "2025-04-08T23:46:00",
+      "duracionEscuchada": 218,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 299,
+      "usuarioId": 49,
+      "cancionId": 145,
+      "fechaHora": "2025-04-09T00:23:00",
+      "duracionEscuchada": 229,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 300,
+      "usuarioId": 50,
+      "cancionId": 150,
+      "fechaHora": "2025-04-09T01:00:00",
+      "duracionEscuchada": 240,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 301,
+      "usuarioId": 1,
+      "cancionId": 5,
+      "fechaHora": "2025-04-09T01:37:00",
+      "duracionEscuchada": 251,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 302,
+      "usuarioId": 2,
+      "cancionId": 10,
+      "fechaHora": "2025-04-09T02:14:00",
+      "duracionEscuchada": 262,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 303,
+      "usuarioId": 3,
+      "cancionId": 15,
+      "fechaHora": "2025-04-09T02:51:00",
+      "duracionEscuchada": 273,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 304,
+      "usuarioId": 4,
+      "cancionId": 20,
+      "fechaHora": "2025-04-09T03:28:00",
+      "duracionEscuchada": 284,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 305,
+      "usuarioId": 5,
+      "cancionId": 26,
+      "fechaHora": "2025-04-09T04:05:00",
+      "duracionEscuchada": 295,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 306,
+      "usuarioId": 6,
+      "cancionId": 30,
+      "fechaHora": "2025-04-09T04:42:00",
+      "duracionEscuchada": 306,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 307,
+      "usuarioId": 7,
+      "cancionId": 35,
+      "fechaHora": "2025-04-09T05:19:00",
+      "duracionEscuchada": 317,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 308,
+      "usuarioId": 8,
+      "cancionId": 40,
+      "fechaHora": "2025-04-09T05:56:00",
+      "duracionEscuchada": 68,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 309,
+      "usuarioId": 9,
+      "cancionId": 45,
+      "fechaHora": "2025-04-09T06:33:00",
+      "duracionEscuchada": 79,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 310,
+      "usuarioId": 10,
+      "cancionId": 50,
+      "fechaHora": "2025-04-09T07:10:00",
+      "duracionEscuchada": 90,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 311,
+      "usuarioId": 11,
+      "cancionId": 55,
+      "fechaHora": "2025-04-09T07:47:00",
+      "duracionEscuchada": 101,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 312,
+      "usuarioId": 12,
+      "cancionId": 60,
+      "fechaHora": "2025-04-09T08:24:00",
+      "duracionEscuchada": 112,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 313,
+      "usuarioId": 13,
+      "cancionId": 65,
+      "fechaHora": "2025-04-09T09:01:00",
+      "duracionEscuchada": 123,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 314,
+      "usuarioId": 14,
+      "cancionId": 71,
+      "fechaHora": "2025-04-09T09:38:00",
+      "duracionEscuchada": 134,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 315,
+      "usuarioId": 15,
+      "cancionId": 75,
+      "fechaHora": "2025-04-09T10:15:00",
+      "duracionEscuchada": 145,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 316,
+      "usuarioId": 16,
+      "cancionId": 80,
+      "fechaHora": "2025-04-09T10:52:00",
+      "duracionEscuchada": 156,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 317,
+      "usuarioId": 17,
+      "cancionId": 85,
+      "fechaHora": "2025-04-09T11:29:00",
+      "duracionEscuchada": 167,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 318,
+      "usuarioId": 18,
+      "cancionId": 90,
+      "fechaHora": "2025-04-09T12:06:00",
+      "duracionEscuchada": 178,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 319,
+      "usuarioId": 19,
+      "cancionId": 95,
+      "fechaHora": "2025-04-09T12:43:00",
+      "duracionEscuchada": 189,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 320,
+      "usuarioId": 20,
+      "cancionId": 100,
+      "fechaHora": "2025-04-09T13:20:00",
+      "duracionEscuchada": 200,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 321,
+      "usuarioId": 21,
+      "cancionId": 105,
+      "fechaHora": "2025-04-09T13:57:00",
+      "duracionEscuchada": 211,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 322,
+      "usuarioId": 22,
+      "cancionId": 110,
+      "fechaHora": "2025-04-09T14:34:00",
+      "duracionEscuchada": 222,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 323,
+      "usuarioId": 23,
+      "cancionId": 115,
+      "fechaHora": "2025-04-09T15:11:00",
+      "duracionEscuchada": 233,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 324,
+      "usuarioId": 24,
+      "cancionId": 121,
+      "fechaHora": "2025-04-09T15:48:00",
+      "duracionEscuchada": 244,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 325,
+      "usuarioId": 25,
+      "cancionId": 125,
+      "fechaHora": "2025-04-09T16:25:00",
+      "duracionEscuchada": 255,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 326,
+      "usuarioId": 26,
+      "cancionId": 130,
+      "fechaHora": "2025-04-09T17:02:00",
+      "duracionEscuchada": 266,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 327,
+      "usuarioId": 27,
+      "cancionId": 135,
+      "fechaHora": "2025-04-09T17:39:00",
+      "duracionEscuchada": 277,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 328,
+      "usuarioId": 28,
+      "cancionId": 140,
+      "fechaHora": "2025-04-09T18:16:00",
+      "duracionEscuchada": 288,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 329,
+      "usuarioId": 29,
+      "cancionId": 145,
+      "fechaHora": "2025-04-09T18:53:00",
+      "duracionEscuchada": 299,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 330,
+      "usuarioId": 30,
+      "cancionId": 150,
+      "fechaHora": "2025-04-09T19:30:00",
+      "duracionEscuchada": 310,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 331,
+      "usuarioId": 31,
+      "cancionId": 5,
+      "fechaHora": "2025-04-09T20:07:00",
+      "duracionEscuchada": 61,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 332,
+      "usuarioId": 32,
+      "cancionId": 10,
+      "fechaHora": "2025-04-09T20:44:00",
+      "duracionEscuchada": 72,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 333,
+      "usuarioId": 33,
+      "cancionId": 15,
+      "fechaHora": "2025-04-09T21:21:00",
+      "duracionEscuchada": 83,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 334,
+      "usuarioId": 34,
+      "cancionId": 20,
+      "fechaHora": "2025-04-09T21:58:00",
+      "duracionEscuchada": 94,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 335,
+      "usuarioId": 35,
+      "cancionId": 26,
+      "fechaHora": "2025-04-09T22:35:00",
+      "duracionEscuchada": 105,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 336,
+      "usuarioId": 36,
+      "cancionId": 30,
+      "fechaHora": "2025-04-09T23:12:00",
+      "duracionEscuchada": 116,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 337,
+      "usuarioId": 37,
+      "cancionId": 35,
+      "fechaHora": "2025-04-09T23:49:00",
+      "duracionEscuchada": 127,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 338,
+      "usuarioId": 38,
+      "cancionId": 40,
+      "fechaHora": "2025-04-10T00:26:00",
+      "duracionEscuchada": 138,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 339,
+      "usuarioId": 39,
+      "cancionId": 45,
+      "fechaHora": "2025-04-10T01:03:00",
+      "duracionEscuchada": 149,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 340,
+      "usuarioId": 40,
+      "cancionId": 50,
+      "fechaHora": "2025-04-10T01:40:00",
+      "duracionEscuchada": 160,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 341,
+      "usuarioId": 41,
+      "cancionId": 55,
+      "fechaHora": "2025-04-10T02:17:00",
+      "duracionEscuchada": 171,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 342,
+      "usuarioId": 42,
+      "cancionId": 60,
+      "fechaHora": "2025-04-10T02:54:00",
+      "duracionEscuchada": 182,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 343,
+      "usuarioId": 43,
+      "cancionId": 65,
+      "fechaHora": "2025-04-10T03:31:00",
+      "duracionEscuchada": 193,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 344,
+      "usuarioId": 44,
+      "cancionId": 71,
+      "fechaHora": "2025-04-10T04:08:00",
+      "duracionEscuchada": 204,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 345,
+      "usuarioId": 45,
+      "cancionId": 75,
+      "fechaHora": "2025-04-10T04:45:00",
+      "duracionEscuchada": 215,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 346,
+      "usuarioId": 46,
+      "cancionId": 80,
+      "fechaHora": "2025-04-10T05:22:00",
+      "duracionEscuchada": 226,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 347,
+      "usuarioId": 47,
+      "cancionId": 85,
+      "fechaHora": "2025-04-10T05:59:00",
+      "duracionEscuchada": 237,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 348,
+      "usuarioId": 48,
+      "cancionId": 90,
+      "fechaHora": "2025-04-10T06:36:00",
+      "duracionEscuchada": 248,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 349,
+      "usuarioId": 49,
+      "cancionId": 95,
+      "fechaHora": "2025-04-10T07:13:00",
+      "duracionEscuchada": 259,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 350,
+      "usuarioId": 50,
+      "cancionId": 100,
+      "fechaHora": "2025-04-10T07:50:00",
+      "duracionEscuchada": 270,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 351,
+      "usuarioId": 1,
+      "cancionId": 105,
+      "fechaHora": "2025-04-10T08:27:00",
+      "duracionEscuchada": 281,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 352,
+      "usuarioId": 2,
+      "cancionId": 110,
+      "fechaHora": "2025-04-10T09:04:00",
+      "duracionEscuchada": 292,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 353,
+      "usuarioId": 3,
+      "cancionId": 115,
+      "fechaHora": "2025-04-10T09:41:00",
+      "duracionEscuchada": 303,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 354,
+      "usuarioId": 4,
+      "cancionId": 121,
+      "fechaHora": "2025-04-10T10:18:00",
+      "duracionEscuchada": 314,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 355,
+      "usuarioId": 5,
+      "cancionId": 125,
+      "fechaHora": "2025-04-10T10:55:00",
+      "duracionEscuchada": 65,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 356,
+      "usuarioId": 6,
+      "cancionId": 130,
+      "fechaHora": "2025-04-10T11:32:00",
+      "duracionEscuchada": 76,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 357,
+      "usuarioId": 7,
+      "cancionId": 135,
+      "fechaHora": "2025-04-10T12:09:00",
+      "duracionEscuchada": 87,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 358,
+      "usuarioId": 8,
+      "cancionId": 140,
+      "fechaHora": "2025-04-10T12:46:00",
+      "duracionEscuchada": 98,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 359,
+      "usuarioId": 9,
+      "cancionId": 145,
+      "fechaHora": "2025-04-10T13:23:00",
+      "duracionEscuchada": 109,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 360,
+      "usuarioId": 10,
+      "cancionId": 150,
+      "fechaHora": "2025-04-10T14:00:00",
+      "duracionEscuchada": 120,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 361,
+      "usuarioId": 11,
+      "cancionId": 5,
+      "fechaHora": "2025-04-10T14:37:00",
+      "duracionEscuchada": 131,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 362,
+      "usuarioId": 12,
+      "cancionId": 10,
+      "fechaHora": "2025-04-10T15:14:00",
+      "duracionEscuchada": 142,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 363,
+      "usuarioId": 13,
+      "cancionId": 15,
+      "fechaHora": "2025-04-10T15:51:00",
+      "duracionEscuchada": 153,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 364,
+      "usuarioId": 14,
+      "cancionId": 20,
+      "fechaHora": "2025-04-10T16:28:00",
+      "duracionEscuchada": 164,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 365,
+      "usuarioId": 15,
+      "cancionId": 26,
+      "fechaHora": "2025-04-10T17:05:00",
+      "duracionEscuchada": 175,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 366,
+      "usuarioId": 16,
+      "cancionId": 30,
+      "fechaHora": "2025-04-10T17:42:00",
+      "duracionEscuchada": 186,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 367,
+      "usuarioId": 17,
+      "cancionId": 35,
+      "fechaHora": "2025-04-10T18:19:00",
+      "duracionEscuchada": 197,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 368,
+      "usuarioId": 18,
+      "cancionId": 40,
+      "fechaHora": "2025-04-10T18:56:00",
+      "duracionEscuchada": 208,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 369,
+      "usuarioId": 19,
+      "cancionId": 45,
+      "fechaHora": "2025-04-10T19:33:00",
+      "duracionEscuchada": 219,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 370,
+      "usuarioId": 20,
+      "cancionId": 50,
+      "fechaHora": "2025-04-10T20:10:00",
+      "duracionEscuchada": 230,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 371,
+      "usuarioId": 21,
+      "cancionId": 55,
+      "fechaHora": "2025-04-10T20:47:00",
+      "duracionEscuchada": 241,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 372,
+      "usuarioId": 22,
+      "cancionId": 60,
+      "fechaHora": "2025-04-10T21:24:00",
+      "duracionEscuchada": 252,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 373,
+      "usuarioId": 23,
+      "cancionId": 65,
+      "fechaHora": "2025-04-10T22:01:00",
+      "duracionEscuchada": 263,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 374,
+      "usuarioId": 24,
+      "cancionId": 71,
+      "fechaHora": "2025-04-10T22:38:00",
+      "duracionEscuchada": 274,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 375,
+      "usuarioId": 25,
+      "cancionId": 75,
+      "fechaHora": "2025-04-10T23:15:00",
+      "duracionEscuchada": 285,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 376,
+      "usuarioId": 26,
+      "cancionId": 80,
+      "fechaHora": "2025-04-10T23:52:00",
+      "duracionEscuchada": 296,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 377,
+      "usuarioId": 27,
+      "cancionId": 85,
+      "fechaHora": "2025-04-11T00:29:00",
+      "duracionEscuchada": 307,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 378,
+      "usuarioId": 28,
+      "cancionId": 90,
+      "fechaHora": "2025-04-11T01:06:00",
+      "duracionEscuchada": 318,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 379,
+      "usuarioId": 29,
+      "cancionId": 95,
+      "fechaHora": "2025-04-11T01:43:00",
+      "duracionEscuchada": 69,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 380,
+      "usuarioId": 30,
+      "cancionId": 100,
+      "fechaHora": "2025-04-11T02:20:00",
+      "duracionEscuchada": 80,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 381,
+      "usuarioId": 31,
+      "cancionId": 105,
+      "fechaHora": "2025-04-11T02:57:00",
+      "duracionEscuchada": 91,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 382,
+      "usuarioId": 32,
+      "cancionId": 110,
+      "fechaHora": "2025-04-11T03:34:00",
+      "duracionEscuchada": 102,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 383,
+      "usuarioId": 33,
+      "cancionId": 115,
+      "fechaHora": "2025-04-11T04:11:00",
+      "duracionEscuchada": 113,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 384,
+      "usuarioId": 34,
+      "cancionId": 121,
+      "fechaHora": "2025-04-11T04:48:00",
+      "duracionEscuchada": 124,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 385,
+      "usuarioId": 35,
+      "cancionId": 125,
+      "fechaHora": "2025-04-11T05:25:00",
+      "duracionEscuchada": 135,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 386,
+      "usuarioId": 36,
+      "cancionId": 130,
+      "fechaHora": "2025-04-11T06:02:00",
+      "duracionEscuchada": 146,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 387,
+      "usuarioId": 37,
+      "cancionId": 135,
+      "fechaHora": "2025-04-11T06:39:00",
+      "duracionEscuchada": 157,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 388,
+      "usuarioId": 38,
+      "cancionId": 140,
+      "fechaHora": "2025-04-11T07:16:00",
+      "duracionEscuchada": 168,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 389,
+      "usuarioId": 39,
+      "cancionId": 145,
+      "fechaHora": "2025-04-11T07:53:00",
+      "duracionEscuchada": 179,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 390,
+      "usuarioId": 40,
+      "cancionId": 150,
+      "fechaHora": "2025-04-11T08:30:00",
+      "duracionEscuchada": 190,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 391,
+      "usuarioId": 41,
+      "cancionId": 5,
+      "fechaHora": "2025-04-11T09:07:00",
+      "duracionEscuchada": 201,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 392,
+      "usuarioId": 42,
+      "cancionId": 10,
+      "fechaHora": "2025-04-11T09:44:00",
+      "duracionEscuchada": 212,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 393,
+      "usuarioId": 43,
+      "cancionId": 15,
+      "fechaHora": "2025-04-11T10:21:00",
+      "duracionEscuchada": 223,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 394,
+      "usuarioId": 44,
+      "cancionId": 20,
+      "fechaHora": "2025-04-11T10:58:00",
+      "duracionEscuchada": 234,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 395,
+      "usuarioId": 45,
+      "cancionId": 26,
+      "fechaHora": "2025-04-11T11:35:00",
+      "duracionEscuchada": 245,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 396,
+      "usuarioId": 46,
+      "cancionId": 30,
+      "fechaHora": "2025-04-11T12:12:00",
+      "duracionEscuchada": 256,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 397,
+      "usuarioId": 47,
+      "cancionId": 35,
+      "fechaHora": "2025-04-11T12:49:00",
+      "duracionEscuchada": 267,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 398,
+      "usuarioId": 48,
+      "cancionId": 40,
+      "fechaHora": "2025-04-11T13:26:00",
+      "duracionEscuchada": 278,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 399,
+      "usuarioId": 49,
+      "cancionId": 45,
+      "fechaHora": "2025-04-11T14:03:00",
+      "duracionEscuchada": 289,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 400,
+      "usuarioId": 50,
+      "cancionId": 50,
+      "fechaHora": "2025-04-11T14:40:00",
+      "duracionEscuchada": 300,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 401,
+      "usuarioId": 1,
+      "cancionId": 55,
+      "fechaHora": "2025-04-11T15:17:00",
+      "duracionEscuchada": 311,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 402,
+      "usuarioId": 2,
+      "cancionId": 60,
+      "fechaHora": "2025-04-11T15:54:00",
+      "duracionEscuchada": 62,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 403,
+      "usuarioId": 3,
+      "cancionId": 65,
+      "fechaHora": "2025-04-11T16:31:00",
+      "duracionEscuchada": 73,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 404,
+      "usuarioId": 4,
+      "cancionId": 71,
+      "fechaHora": "2025-04-11T17:08:00",
+      "duracionEscuchada": 84,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 405,
+      "usuarioId": 5,
+      "cancionId": 75,
+      "fechaHora": "2025-04-11T17:45:00",
+      "duracionEscuchada": 95,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 406,
+      "usuarioId": 6,
+      "cancionId": 80,
+      "fechaHora": "2025-04-11T18:22:00",
+      "duracionEscuchada": 106,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 407,
+      "usuarioId": 7,
+      "cancionId": 85,
+      "fechaHora": "2025-04-11T18:59:00",
+      "duracionEscuchada": 117,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 408,
+      "usuarioId": 8,
+      "cancionId": 90,
+      "fechaHora": "2025-04-11T19:36:00",
+      "duracionEscuchada": 128,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 409,
+      "usuarioId": 9,
+      "cancionId": 95,
+      "fechaHora": "2025-04-11T20:13:00",
+      "duracionEscuchada": 139,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 410,
+      "usuarioId": 10,
+      "cancionId": 100,
+      "fechaHora": "2025-04-11T20:50:00",
+      "duracionEscuchada": 150,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 411,
+      "usuarioId": 11,
+      "cancionId": 105,
+      "fechaHora": "2025-04-11T21:27:00",
+      "duracionEscuchada": 161,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 412,
+      "usuarioId": 12,
+      "cancionId": 110,
+      "fechaHora": "2025-04-11T22:04:00",
+      "duracionEscuchada": 172,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 413,
+      "usuarioId": 13,
+      "cancionId": 115,
+      "fechaHora": "2025-04-11T22:41:00",
+      "duracionEscuchada": 183,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 414,
+      "usuarioId": 14,
+      "cancionId": 121,
+      "fechaHora": "2025-04-11T23:18:00",
+      "duracionEscuchada": 194,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 415,
+      "usuarioId": 15,
+      "cancionId": 125,
+      "fechaHora": "2025-04-11T23:55:00",
+      "duracionEscuchada": 205,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 416,
+      "usuarioId": 16,
+      "cancionId": 130,
+      "fechaHora": "2025-04-12T00:32:00",
+      "duracionEscuchada": 216,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 417,
+      "usuarioId": 17,
+      "cancionId": 135,
+      "fechaHora": "2025-04-12T01:09:00",
+      "duracionEscuchada": 227,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 418,
+      "usuarioId": 18,
+      "cancionId": 140,
+      "fechaHora": "2025-04-12T01:46:00",
+      "duracionEscuchada": 238,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 419,
+      "usuarioId": 19,
+      "cancionId": 145,
+      "fechaHora": "2025-04-12T02:23:00",
+      "duracionEscuchada": 249,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 420,
+      "usuarioId": 20,
+      "cancionId": 150,
+      "fechaHora": "2025-04-12T03:00:00",
+      "duracionEscuchada": 260,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 421,
+      "usuarioId": 21,
+      "cancionId": 5,
+      "fechaHora": "2025-04-12T03:37:00",
+      "duracionEscuchada": 271,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 422,
+      "usuarioId": 22,
+      "cancionId": 10,
+      "fechaHora": "2025-04-12T04:14:00",
+      "duracionEscuchada": 282,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 423,
+      "usuarioId": 23,
+      "cancionId": 15,
+      "fechaHora": "2025-04-12T04:51:00",
+      "duracionEscuchada": 293,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 424,
+      "usuarioId": 24,
+      "cancionId": 20,
+      "fechaHora": "2025-04-12T05:28:00",
+      "duracionEscuchada": 304,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 425,
+      "usuarioId": 25,
+      "cancionId": 26,
+      "fechaHora": "2025-04-12T06:05:00",
+      "duracionEscuchada": 315,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 426,
+      "usuarioId": 26,
+      "cancionId": 30,
+      "fechaHora": "2025-04-12T06:42:00",
+      "duracionEscuchada": 66,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 427,
+      "usuarioId": 27,
+      "cancionId": 35,
+      "fechaHora": "2025-04-12T07:19:00",
+      "duracionEscuchada": 77,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 428,
+      "usuarioId": 28,
+      "cancionId": 40,
+      "fechaHora": "2025-04-12T07:56:00",
+      "duracionEscuchada": 88,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 429,
+      "usuarioId": 29,
+      "cancionId": 45,
+      "fechaHora": "2025-04-12T08:33:00",
+      "duracionEscuchada": 99,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 430,
+      "usuarioId": 30,
+      "cancionId": 50,
+      "fechaHora": "2025-04-12T09:10:00",
+      "duracionEscuchada": 110,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 431,
+      "usuarioId": 31,
+      "cancionId": 55,
+      "fechaHora": "2025-04-12T09:47:00",
+      "duracionEscuchada": 121,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 432,
+      "usuarioId": 32,
+      "cancionId": 60,
+      "fechaHora": "2025-04-12T10:24:00",
+      "duracionEscuchada": 132,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 433,
+      "usuarioId": 33,
+      "cancionId": 65,
+      "fechaHora": "2025-04-12T11:01:00",
+      "duracionEscuchada": 143,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 434,
+      "usuarioId": 34,
+      "cancionId": 71,
+      "fechaHora": "2025-04-12T11:38:00",
+      "duracionEscuchada": 154,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 435,
+      "usuarioId": 35,
+      "cancionId": 75,
+      "fechaHora": "2025-04-12T12:15:00",
+      "duracionEscuchada": 165,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 436,
+      "usuarioId": 36,
+      "cancionId": 80,
+      "fechaHora": "2025-04-12T12:52:00",
+      "duracionEscuchada": 176,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 437,
+      "usuarioId": 37,
+      "cancionId": 85,
+      "fechaHora": "2025-04-12T13:29:00",
+      "duracionEscuchada": 187,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 438,
+      "usuarioId": 38,
+      "cancionId": 90,
+      "fechaHora": "2025-04-12T14:06:00",
+      "duracionEscuchada": 198,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 439,
+      "usuarioId": 39,
+      "cancionId": 95,
+      "fechaHora": "2025-04-12T14:43:00",
+      "duracionEscuchada": 209,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 440,
+      "usuarioId": 40,
+      "cancionId": 100,
+      "fechaHora": "2025-04-12T15:20:00",
+      "duracionEscuchada": 220,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 441,
+      "usuarioId": 41,
+      "cancionId": 105,
+      "fechaHora": "2025-04-12T15:57:00",
+      "duracionEscuchada": 231,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 442,
+      "usuarioId": 42,
+      "cancionId": 110,
+      "fechaHora": "2025-04-12T16:34:00",
+      "duracionEscuchada": 242,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 443,
+      "usuarioId": 43,
+      "cancionId": 115,
+      "fechaHora": "2025-04-12T17:11:00",
+      "duracionEscuchada": 253,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 444,
+      "usuarioId": 44,
+      "cancionId": 121,
+      "fechaHora": "2025-04-12T17:48:00",
+      "duracionEscuchada": 264,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 445,
+      "usuarioId": 45,
+      "cancionId": 125,
+      "fechaHora": "2025-04-12T18:25:00",
+      "duracionEscuchada": 275,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 446,
+      "usuarioId": 46,
+      "cancionId": 130,
+      "fechaHora": "2025-04-12T19:02:00",
+      "duracionEscuchada": 286,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 447,
+      "usuarioId": 47,
+      "cancionId": 135,
+      "fechaHora": "2025-04-12T19:39:00",
+      "duracionEscuchada": 297,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 448,
+      "usuarioId": 48,
+      "cancionId": 140,
+      "fechaHora": "2025-04-12T20:16:00",
+      "duracionEscuchada": 308,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 449,
+      "usuarioId": 49,
+      "cancionId": 145,
+      "fechaHora": "2025-04-12T20:53:00",
+      "duracionEscuchada": 319,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 450,
+      "usuarioId": 50,
+      "cancionId": 150,
+      "fechaHora": "2025-04-12T21:30:00",
+      "duracionEscuchada": 70,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 451,
+      "usuarioId": 1,
+      "cancionId": 5,
+      "fechaHora": "2025-04-12T22:07:00",
+      "duracionEscuchada": 81,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 452,
+      "usuarioId": 2,
+      "cancionId": 10,
+      "fechaHora": "2025-04-12T22:44:00",
+      "duracionEscuchada": 92,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 453,
+      "usuarioId": 3,
+      "cancionId": 15,
+      "fechaHora": "2025-04-12T23:21:00",
+      "duracionEscuchada": 103,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 454,
+      "usuarioId": 4,
+      "cancionId": 20,
+      "fechaHora": "2025-04-12T23:58:00",
+      "duracionEscuchada": 114,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 455,
+      "usuarioId": 5,
+      "cancionId": 26,
+      "fechaHora": "2025-04-13T00:35:00",
+      "duracionEscuchada": 125,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 456,
+      "usuarioId": 6,
+      "cancionId": 30,
+      "fechaHora": "2025-04-13T01:12:00",
+      "duracionEscuchada": 136,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 457,
+      "usuarioId": 7,
+      "cancionId": 35,
+      "fechaHora": "2025-04-13T01:49:00",
+      "duracionEscuchada": 147,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 458,
+      "usuarioId": 8,
+      "cancionId": 40,
+      "fechaHora": "2025-04-13T02:26:00",
+      "duracionEscuchada": 158,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 459,
+      "usuarioId": 9,
+      "cancionId": 45,
+      "fechaHora": "2025-04-13T03:03:00",
+      "duracionEscuchada": 169,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 460,
+      "usuarioId": 10,
+      "cancionId": 50,
+      "fechaHora": "2025-04-13T03:40:00",
+      "duracionEscuchada": 180,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 461,
+      "usuarioId": 11,
+      "cancionId": 55,
+      "fechaHora": "2025-04-13T04:17:00",
+      "duracionEscuchada": 191,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 462,
+      "usuarioId": 12,
+      "cancionId": 60,
+      "fechaHora": "2025-04-13T04:54:00",
+      "duracionEscuchada": 202,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 463,
+      "usuarioId": 13,
+      "cancionId": 65,
+      "fechaHora": "2025-04-13T05:31:00",
+      "duracionEscuchada": 213,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 464,
+      "usuarioId": 14,
+      "cancionId": 71,
+      "fechaHora": "2025-04-13T06:08:00",
+      "duracionEscuchada": 224,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 465,
+      "usuarioId": 15,
+      "cancionId": 75,
+      "fechaHora": "2025-04-13T06:45:00",
+      "duracionEscuchada": 235,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 466,
+      "usuarioId": 16,
+      "cancionId": 80,
+      "fechaHora": "2025-04-13T07:22:00",
+      "duracionEscuchada": 246,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 467,
+      "usuarioId": 17,
+      "cancionId": 85,
+      "fechaHora": "2025-04-13T07:59:00",
+      "duracionEscuchada": 257,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 468,
+      "usuarioId": 18,
+      "cancionId": 90,
+      "fechaHora": "2025-04-13T08:36:00",
+      "duracionEscuchada": 268,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 469,
+      "usuarioId": 19,
+      "cancionId": 95,
+      "fechaHora": "2025-04-13T09:13:00",
+      "duracionEscuchada": 279,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 470,
+      "usuarioId": 20,
+      "cancionId": 100,
+      "fechaHora": "2025-04-13T09:50:00",
+      "duracionEscuchada": 290,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 471,
+      "usuarioId": 21,
+      "cancionId": 105,
+      "fechaHora": "2025-04-13T10:27:00",
+      "duracionEscuchada": 301,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 472,
+      "usuarioId": 22,
+      "cancionId": 110,
+      "fechaHora": "2025-04-13T11:04:00",
+      "duracionEscuchada": 312,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 473,
+      "usuarioId": 23,
+      "cancionId": 115,
+      "fechaHora": "2025-04-13T11:41:00",
+      "duracionEscuchada": 63,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 474,
+      "usuarioId": 24,
+      "cancionId": 121,
+      "fechaHora": "2025-04-13T12:18:00",
+      "duracionEscuchada": 74,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 475,
+      "usuarioId": 25,
+      "cancionId": 125,
+      "fechaHora": "2025-04-13T12:55:00",
+      "duracionEscuchada": 85,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 476,
+      "usuarioId": 26,
+      "cancionId": 130,
+      "fechaHora": "2025-04-13T13:32:00",
+      "duracionEscuchada": 96,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 477,
+      "usuarioId": 27,
+      "cancionId": 135,
+      "fechaHora": "2025-04-13T14:09:00",
+      "duracionEscuchada": 107,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 478,
+      "usuarioId": 28,
+      "cancionId": 140,
+      "fechaHora": "2025-04-13T14:46:00",
+      "duracionEscuchada": 118,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 479,
+      "usuarioId": 29,
+      "cancionId": 145,
+      "fechaHora": "2025-04-13T15:23:00",
+      "duracionEscuchada": 129,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 480,
+      "usuarioId": 30,
+      "cancionId": 150,
+      "fechaHora": "2025-04-13T16:00:00",
+      "duracionEscuchada": 140,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 481,
+      "usuarioId": 31,
+      "cancionId": 5,
+      "fechaHora": "2025-04-13T16:37:00",
+      "duracionEscuchada": 151,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 482,
+      "usuarioId": 32,
+      "cancionId": 10,
+      "fechaHora": "2025-04-13T17:14:00",
+      "duracionEscuchada": 162,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 483,
+      "usuarioId": 33,
+      "cancionId": 15,
+      "fechaHora": "2025-04-13T17:51:00",
+      "duracionEscuchada": 173,
+      "paisReproduccion": "México",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 484,
+      "usuarioId": 34,
+      "cancionId": 20,
+      "fechaHora": "2025-04-13T18:28:00",
+      "duracionEscuchada": 184,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 485,
+      "usuarioId": 35,
+      "cancionId": 26,
+      "fechaHora": "2025-04-13T19:05:00",
+      "duracionEscuchada": 195,
+      "paisReproduccion": "España",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 486,
+      "usuarioId": 36,
+      "cancionId": 30,
+      "fechaHora": "2025-04-13T19:42:00",
+      "duracionEscuchada": 206,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 487,
+      "usuarioId": 37,
+      "cancionId": 35,
+      "fechaHora": "2025-04-13T20:19:00",
+      "duracionEscuchada": 217,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 488,
+      "usuarioId": 38,
+      "cancionId": 40,
+      "fechaHora": "2025-04-13T20:56:00",
+      "duracionEscuchada": 228,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 489,
+      "usuarioId": 39,
+      "cancionId": 45,
+      "fechaHora": "2025-04-13T21:33:00",
+      "duracionEscuchada": 239,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 490,
+      "usuarioId": 40,
+      "cancionId": 50,
+      "fechaHora": "2025-04-13T22:10:00",
+      "duracionEscuchada": 250,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 491,
+      "usuarioId": 41,
+      "cancionId": 55,
+      "fechaHora": "2025-04-13T22:47:00",
+      "duracionEscuchada": 261,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 492,
+      "usuarioId": 42,
+      "cancionId": 60,
+      "fechaHora": "2025-04-13T23:24:00",
+      "duracionEscuchada": 272,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 493,
+      "usuarioId": 43,
+      "cancionId": 65,
+      "fechaHora": "2025-04-14T00:01:00",
+      "duracionEscuchada": 283,
+      "paisReproduccion": "México",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 494,
+      "usuarioId": 44,
+      "cancionId": 71,
+      "fechaHora": "2025-04-14T00:38:00",
+      "duracionEscuchada": 294,
+      "paisReproduccion": "Argentina",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 495,
+      "usuarioId": 45,
+      "cancionId": 75,
+      "fechaHora": "2025-04-14T01:15:00",
+      "duracionEscuchada": 305,
+      "paisReproduccion": "España",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 496,
+      "usuarioId": 46,
+      "cancionId": 80,
+      "fechaHora": "2025-04-14T01:52:00",
+      "duracionEscuchada": 316,
+      "paisReproduccion": "Estados Unidos",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 497,
+      "usuarioId": 47,
+      "cancionId": 85,
+      "fechaHora": "2025-04-14T02:29:00",
+      "duracionEscuchada": 67,
+      "paisReproduccion": "Chile",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 498,
+      "usuarioId": 48,
+      "cancionId": 90,
+      "fechaHora": "2025-04-14T03:06:00",
+      "duracionEscuchada": 78,
+      "paisReproduccion": "Perú",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 499,
+      "usuarioId": 49,
+      "cancionId": 95,
+      "fechaHora": "2025-04-14T03:43:00",
+      "duracionEscuchada": 89,
+      "paisReproduccion": "Puerto Rico",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 500,
+      "usuarioId": 50,
+      "cancionId": 100,
+      "fechaHora": "2025-04-14T04:20:00",
+      "duracionEscuchada": 100,
+      "paisReproduccion": "Canadá",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 501,
+      "usuarioId": 1,
+      "cancionId": 1,
+      "fechaHora": "2026-04-29T15:14:53.243",
+      "duracionEscuchada": 120,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 504,
+      "usuarioId": 1,
+      "cancionId": 150,
+      "fechaHora": "2026-05-29T04:59:55.960",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 505,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:41.927",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 506,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:43.723",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 507,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:44.473",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 508,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:45.050",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 509,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:45.583",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 510,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:46.047",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 511,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:46.477",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 512,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:46.863",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 513,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:47.270",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 514,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:47.620",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 515,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:47.980",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 516,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:48.327",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 517,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:48.757",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 518,
+      "usuarioId": 1,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T05:06:49.073",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 519,
+      "usuarioId": 2,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T06:02:04.087",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 520,
+      "usuarioId": 51,
+      "cancionId": 151,
+      "fechaHora": "2026-05-29T06:06:05.247",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 521,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:37.003",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 522,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:38.480",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 523,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:39.390",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 524,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:39.943",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 525,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:40.397",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 526,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:40.627",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 527,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:40.983",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 528,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:41.303",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 529,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:41.653",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 530,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:41.993",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 531,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:46.837",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 532,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:49.180",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 533,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:50.183",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 534,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:50.593",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 535,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:50.977",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 536,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:51.370",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 537,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:51.787",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 538,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:52.213",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 539,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:52.630",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 540,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:53.030",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 541,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:53.440",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 542,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:53.863",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 543,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:54.280",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 544,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:54.680",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 545,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:55.080",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 546,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:55.490",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 547,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:55.937",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 548,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:56.380",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 549,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:56.783",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 550,
+      "usuarioId": 51,
+      "cancionId": 152,
+      "fechaHora": "2026-05-29T06:15:57.187",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 551,
+      "usuarioId": 53,
+      "cancionId": 153,
+      "fechaHora": "2026-05-24T02:05:49.987",
+      "duracionEscuchada": 210,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 552,
+      "usuarioId": 53,
+      "cancionId": 153,
+      "fechaHora": "2026-05-25T02:05:49.987",
+      "duracionEscuchada": 200,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 553,
+      "usuarioId": 53,
+      "cancionId": 153,
+      "fechaHora": "2026-05-26T02:05:49.987",
+      "duracionEscuchada": 210,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 554,
+      "usuarioId": 53,
+      "cancionId": 154,
+      "fechaHora": "2026-05-26T02:05:49.987",
+      "duracionEscuchada": 190,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 555,
+      "usuarioId": 53,
+      "cancionId": 154,
+      "fechaHora": "2026-05-27T02:05:49.987",
+      "duracionEscuchada": 195,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Tablet"
+    },
+    {
+      "reproduccionId": 556,
+      "usuarioId": 53,
+      "cancionId": 155,
+      "fechaHora": "2026-05-27T02:05:49.987",
+      "duracionEscuchada": 220,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 557,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-27T02:05:49.987",
+      "duracionEscuchada": 205,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 558,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-28T02:05:49.987",
+      "duracionEscuchada": 200,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 559,
+      "usuarioId": 53,
+      "cancionId": 157,
+      "fechaHora": "2026-05-28T02:05:49.987",
+      "duracionEscuchada": 180,
+      "paisReproduccion": "Peru",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 560,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-05-29T02:05:49.987",
+      "duracionEscuchada": 240,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Escritorio"
+    },
+    {
+      "reproduccionId": 561,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:36.413",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 562,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:38.203",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 563,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:39.160",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 564,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:39.863",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 565,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:40.427",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 566,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:41.013",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 567,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:41.660",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 568,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:42.200",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 569,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:42.700",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 570,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:43.087",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 571,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:43.463",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 572,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:43.873",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 573,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:44.240",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 574,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaHora": "2026-05-29T08:34:44.647",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 575,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-05-29T08:35:58.473",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 576,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-05-29T08:35:59.780",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 577,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:07:33.960",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 578,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:07:35.197",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 579,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:07:36.163",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 580,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:07:36.900",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 581,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:52.347",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 582,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:53.870",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 583,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:54.527",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 584,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:54.937",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 585,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:55.497",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 586,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:55.880",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 587,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:56.257",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 588,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaHora": "2026-06-01T02:37:56.647",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 589,
+      "usuarioId": 53,
+      "cancionId": 159,
+      "fechaHora": "2026-06-01T02:52:12.143",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 590,
+      "usuarioId": 53,
+      "cancionId": 159,
+      "fechaHora": "2026-06-01T02:52:13.967",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 591,
+      "usuarioId": 53,
+      "cancionId": 159,
+      "fechaHora": "2026-06-01T02:52:14.383",
+      "duracionEscuchada": 30,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Dashboard Creador | StreamFlow{% endblock %}
+{% block content %}
+<section class="hero-panel mb-4">
+    <div>
+        <h1 class="display-6 mb-2">Panel del creador</h1>
+        <p class="mb-0 text-muted">
+            {% if artista %}Artista principal asociado: {{ artista.nombre }}{% else %}No se encontró un artista asociado todavía.{% endif %}
+        </p>
+    </div>
+    <a class="btn btn-streamflow" href="{% url 'reportes' %}">Ver métricas completas</a>
+</section>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3"><div class="metric-card"><span>Álbumes</span><strong>{{ stats.albumes }}</strong></div></div>
+    <div class="col-md-3"><div class="metric-card"><span>Canciones</span><strong>{{ stats.canciones }}</strong></div></div>
+    <div class="col-md-3"><div class="metric-card"><span>Reproducciones</span><strong>{{ stats.reproducciones }}</strong></div></div>
+    <div class="col-md-3"><div class="metric-card"><span>Regalías</span><strong>${{ stats.regalias }}</strong></div></div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Mis álbumes</h2>
+                    <a href="{% url 'creador_albumes' %}">Gestionar</a>
+                </div>
+                {% for album in albumes %}
+                    <div class="py-2 border-bottom">
+                        <strong>{{ album.nombre }}</strong>
+                        <div class="small text-muted">{{ album.estado }} · {{ album.fechalanzamiento|default:"Sin fecha" }}</div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">Aún no tienes álbumes.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card streamflow-card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Catálogo musical</h2>
+                    <a href="{% url 'creador_canciones' %}">Gestionar</a>
+                </div>
+                {% for cancion in canciones %}
+                    <div class="py-2 border-bottom">
+                        <strong>{{ cancion.titulo }}</strong>
+                        <div class="small text-muted">{{ cancion.album.nombre }} · {{ cancion.estado }}</div>
+                    </div>
+                {% empty %}
+                    <p class="text-muted mb-0">No hay canciones cargadas.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

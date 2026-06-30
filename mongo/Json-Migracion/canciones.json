@@ -1,0 +1,2418 @@
+{
+  "canciones": [
+    {
+      "cancionId": 1,
+      "titulo": "Titi Me Pregunto 1",
+      "duracion": 127,
+      "estado": "Activa",
+      "albumId": 1,
+      "fechaLanzamiento": "2022-01-06",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 2,
+      "titulo": "Me Porto Bonito 2",
+      "duracion": 134,
+      "estado": "Inactiva",
+      "albumId": 2,
+      "fechaLanzamiento": "2022-01-11",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 3,
+      "titulo": "Ojitos Lindos 3",
+      "duracion": 141,
+      "estado": "Activa",
+      "albumId": 3,
+      "fechaLanzamiento": "2022-01-16",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 4,
+      "titulo": "TQG 4",
+      "duracion": 148,
+      "estado": "Activa",
+      "albumId": 4,
+      "fechaLanzamiento": "2022-01-21",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 5,
+      "titulo": "Mientras Me Curo del Cora 5",
+      "duracion": 155,
+      "estado": "Activa",
+      "albumId": 5,
+      "fechaLanzamiento": "2022-01-26",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 6,
+      "titulo": "Provenza 6",
+      "duracion": 162,
+      "estado": "Activa",
+      "albumId": 6,
+      "fechaLanzamiento": "2022-01-31",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 7,
+      "titulo": "Monastery 7",
+      "duracion": 169,
+      "estado": "Activa",
+      "albumId": 7,
+      "fechaLanzamiento": "2022-02-05",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 8,
+      "titulo": "Classy 101 8",
+      "duracion": 176,
+      "estado": "Activa",
+      "albumId": 8,
+      "fechaLanzamiento": "2022-02-10",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 9,
+      "titulo": "Te Felicito 9",
+      "duracion": 183,
+      "estado": "Activa",
+      "albumId": 9,
+      "fechaLanzamiento": "2022-02-15",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 10,
+      "titulo": "Antologia 10",
+      "duracion": 190,
+      "estado": "Activa",
+      "albumId": 10,
+      "fechaLanzamiento": "2022-02-20",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 11,
+      "titulo": "Gods Plan 11",
+      "duracion": 197,
+      "estado": "Activa",
+      "albumId": 11,
+      "fechaLanzamiento": "2022-02-25",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 12,
+      "titulo": "In My Feelings 12",
+      "duracion": 204,
+      "estado": "Activa",
+      "albumId": 12,
+      "fechaLanzamiento": "2022-03-02",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 13,
+      "titulo": "Anti Hero 13",
+      "duracion": 211,
+      "estado": "Activa",
+      "albumId": 13,
+      "fechaLanzamiento": "2022-03-07",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 14,
+      "titulo": "Lavender Haze 14",
+      "duracion": 218,
+      "estado": "Activa",
+      "albumId": 14,
+      "fechaLanzamiento": "2022-03-12",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 15,
+      "titulo": "Blinding Lights 15",
+      "duracion": 225,
+      "estado": "Activa",
+      "albumId": 15,
+      "fechaLanzamiento": "2022-03-17",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 16,
+      "titulo": "Save Your Tears 16",
+      "duracion": 232,
+      "estado": "Activa",
+      "albumId": 16,
+      "fechaLanzamiento": "2022-03-22",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 17,
+      "titulo": "Levitating 17",
+      "duracion": 239,
+      "estado": "Activa",
+      "albumId": 17,
+      "fechaLanzamiento": "2022-03-27",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 18,
+      "titulo": "Physical 18",
+      "duracion": 246,
+      "estado": "Activa",
+      "albumId": 18,
+      "fechaLanzamiento": "2022-04-01",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 19,
+      "titulo": "BZRP Session 53 19",
+      "duracion": 253,
+      "estado": "Activa",
+      "albumId": 19,
+      "fechaLanzamiento": "2022-04-06",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 20,
+      "titulo": "BZRP Session 52 20",
+      "duracion": 260,
+      "estado": "Activa",
+      "albumId": 20,
+      "fechaLanzamiento": "2022-04-11",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 21,
+      "titulo": "La Inocente 21",
+      "duracion": 267,
+      "estado": "Activa",
+      "albumId": 21,
+      "fechaLanzamiento": "2022-04-16",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 22,
+      "titulo": "Volando Remix 22",
+      "duracion": 274,
+      "estado": "Activa",
+      "albumId": 22,
+      "fechaLanzamiento": "2022-04-21",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 23,
+      "titulo": "Lala 23",
+      "duracion": 281,
+      "estado": "Activa",
+      "albumId": 23,
+      "fechaLanzamiento": "2022-04-26",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 24,
+      "titulo": "Girl 24",
+      "duracion": 288,
+      "estado": "Activa",
+      "albumId": 24,
+      "fechaLanzamiento": "2022-05-01",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 25,
+      "titulo": "Todo de Ti 25",
+      "duracion": 295,
+      "estado": "Inactiva",
+      "albumId": 25,
+      "fechaLanzamiento": "2022-05-06",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 26,
+      "titulo": "Desesperados 26",
+      "duracion": 302,
+      "estado": "Activa",
+      "albumId": 26,
+      "fechaLanzamiento": "2022-05-11",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 27,
+      "titulo": "China 27",
+      "duracion": 309,
+      "estado": "Activa",
+      "albumId": 27,
+      "fechaLanzamiento": "2022-05-16",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 28,
+      "titulo": "Secreto 28",
+      "duracion": 316,
+      "estado": "Activa",
+      "albumId": 28,
+      "fechaLanzamiento": "2022-05-21",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 29,
+      "titulo": "Mi Gente 29",
+      "duracion": 323,
+      "estado": "Activa",
+      "albumId": 29,
+      "fechaLanzamiento": "2022-05-26",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 30,
+      "titulo": "Azul 30",
+      "duracion": 330,
+      "estado": "Activa",
+      "albumId": 30,
+      "fechaLanzamiento": "2022-05-31",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 31,
+      "titulo": "Hawai 31",
+      "duracion": 337,
+      "estado": "Activa",
+      "albumId": 31,
+      "fechaLanzamiento": "2022-06-05",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 32,
+      "titulo": "Felices los 4 32",
+      "duracion": 344,
+      "estado": "Activa",
+      "albumId": 32,
+      "fechaLanzamiento": "2022-06-10",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 33,
+      "titulo": "Positions 33",
+      "duracion": 351,
+      "estado": "Activa",
+      "albumId": 33,
+      "fechaLanzamiento": "2022-06-15",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 34,
+      "titulo": "7 Rings 34",
+      "duracion": 358,
+      "estado": "Activa",
+      "albumId": 34,
+      "fechaLanzamiento": "2022-06-20",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 35,
+      "titulo": "Uptown Funk 35",
+      "duracion": 365,
+      "estado": "Activa",
+      "albumId": 35,
+      "fechaLanzamiento": "2022-06-25",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 36,
+      "titulo": "Locked Out of Heaven 36",
+      "duracion": 372,
+      "estado": "Activa",
+      "albumId": 36,
+      "fechaLanzamiento": "2022-06-30",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 37,
+      "titulo": "Vida de Rico 37",
+      "duracion": 379,
+      "estado": "Activa",
+      "albumId": 37,
+      "fechaLanzamiento": "2022-07-05",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 38,
+      "titulo": "Favorito 38",
+      "duracion": 126,
+      "estado": "Activa",
+      "albumId": 38,
+      "fechaLanzamiento": "2022-07-10",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 39,
+      "titulo": "Tacones Rojos 39",
+      "duracion": 133,
+      "estado": "Activa",
+      "albumId": 39,
+      "fechaLanzamiento": "2022-07-15",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 40,
+      "titulo": "Pareja del Año 40",
+      "duracion": 140,
+      "estado": "Activa",
+      "albumId": 40,
+      "fechaLanzamiento": "2022-07-20",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 41,
+      "titulo": "Besos en Guerra 41",
+      "duracion": 147,
+      "estado": "Activa",
+      "albumId": 41,
+      "fechaLanzamiento": "2022-07-25",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 42,
+      "titulo": "No Se Va 42",
+      "duracion": 154,
+      "estado": "Activa",
+      "albumId": 42,
+      "fechaLanzamiento": "2022-07-30",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 43,
+      "titulo": "Believer 43",
+      "duracion": 161,
+      "estado": "Activa",
+      "albumId": 43,
+      "fechaLanzamiento": "2022-08-04",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 44,
+      "titulo": "Radioactive 44",
+      "duracion": 168,
+      "estado": "Activa",
+      "albumId": 44,
+      "fechaLanzamiento": "2022-08-09",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 45,
+      "titulo": "Higher Power 45",
+      "duracion": 175,
+      "estado": "Activa",
+      "albumId": 45,
+      "fechaLanzamiento": "2022-08-14",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 46,
+      "titulo": "Yellow 46",
+      "duracion": 182,
+      "estado": "Activa",
+      "albumId": 46,
+      "fechaLanzamiento": "2022-08-19",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 47,
+      "titulo": "Drivers License 47",
+      "duracion": 189,
+      "estado": "Activa",
+      "albumId": 47,
+      "fechaLanzamiento": "2022-08-24",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 48,
+      "titulo": "Good 4 U 48",
+      "duracion": 196,
+      "estado": "Activa",
+      "albumId": 48,
+      "fechaLanzamiento": "2022-08-29",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 49,
+      "titulo": "Despecha 49",
+      "duracion": 203,
+      "estado": "Activa",
+      "albumId": 49,
+      "fechaLanzamiento": "2022-09-03",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        },
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 50,
+      "titulo": "Con Altura 50",
+      "duracion": 210,
+      "estado": "Activa",
+      "albumId": 50,
+      "fechaLanzamiento": "2022-09-08",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        },
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 51,
+      "titulo": "Wapo Traketero 51",
+      "duracion": 217,
+      "estado": "Activa",
+      "albumId": 1,
+      "fechaLanzamiento": "2022-09-13",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 52,
+      "titulo": "Mamichula 52",
+      "duracion": 224,
+      "estado": "Activa",
+      "albumId": 2,
+      "fechaLanzamiento": "2022-09-18",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 53,
+      "titulo": "La Triple T 53",
+      "duracion": 231,
+      "estado": "Activa",
+      "albumId": 3,
+      "fechaLanzamiento": "2022-09-23",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 54,
+      "titulo": "Bar 54",
+      "duracion": 238,
+      "estado": "Activa",
+      "albumId": 4,
+      "fechaLanzamiento": "2022-09-28",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 55,
+      "titulo": "Adan y Eva 55",
+      "duracion": 245,
+      "estado": "Activa",
+      "albumId": 5,
+      "fechaLanzamiento": "2022-10-03",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 56,
+      "titulo": "Plan A 56",
+      "duracion": 252,
+      "estado": "Activa",
+      "albumId": 6,
+      "fechaLanzamiento": "2022-10-08",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 57,
+      "titulo": "Si No Estas 57",
+      "duracion": 259,
+      "estado": "Activa",
+      "albumId": 7,
+      "fechaLanzamiento": "2022-10-13",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 58,
+      "titulo": "Quito de Noche 58",
+      "duracion": 266,
+      "estado": "Activa",
+      "albumId": 8,
+      "fechaLanzamiento": "2022-10-18",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 59,
+      "titulo": "Titi Me Pregunto 59",
+      "duracion": 273,
+      "estado": "Activa",
+      "albumId": 9,
+      "fechaLanzamiento": "2022-10-23",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 60,
+      "titulo": "Me Porto Bonito 60",
+      "duracion": 280,
+      "estado": "Activa",
+      "albumId": 10,
+      "fechaLanzamiento": "2022-10-28",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 61,
+      "titulo": "Ojitos Lindos 61",
+      "duracion": 287,
+      "estado": "Activa",
+      "albumId": 11,
+      "fechaLanzamiento": "2022-11-02",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 62,
+      "titulo": "TQG 62",
+      "duracion": 294,
+      "estado": "Activa",
+      "albumId": 12,
+      "fechaLanzamiento": "2022-11-07",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 63,
+      "titulo": "Mientras Me Curo del Cora 63",
+      "duracion": 301,
+      "estado": "Activa",
+      "albumId": 13,
+      "fechaLanzamiento": "2022-11-12",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 64,
+      "titulo": "Provenza 64",
+      "duracion": 308,
+      "estado": "Activa",
+      "albumId": 14,
+      "fechaLanzamiento": "2022-11-17",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 65,
+      "titulo": "Monastery 65",
+      "duracion": 315,
+      "estado": "Activa",
+      "albumId": 15,
+      "fechaLanzamiento": "2022-11-22",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 66,
+      "titulo": "Classy 101 66",
+      "duracion": 322,
+      "estado": "Activa",
+      "albumId": 16,
+      "fechaLanzamiento": "2022-11-27",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 67,
+      "titulo": "Te Felicito 67",
+      "duracion": 329,
+      "estado": "Activa",
+      "albumId": 17,
+      "fechaLanzamiento": "2022-12-02",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 68,
+      "titulo": "Antologia 68",
+      "duracion": 336,
+      "estado": "Activa",
+      "albumId": 18,
+      "fechaLanzamiento": "2022-12-07",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 69,
+      "titulo": "Gods Plan 69",
+      "duracion": 343,
+      "estado": "Activa",
+      "albumId": 19,
+      "fechaLanzamiento": "2022-12-12",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 70,
+      "titulo": "In My Feelings 70",
+      "duracion": 350,
+      "estado": "Inactiva",
+      "albumId": 20,
+      "fechaLanzamiento": "2022-12-17",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 71,
+      "titulo": "Anti Hero 71",
+      "duracion": 357,
+      "estado": "Activa",
+      "albumId": 21,
+      "fechaLanzamiento": "2022-12-22",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 72,
+      "titulo": "Lavender Haze 72",
+      "duracion": 364,
+      "estado": "Activa",
+      "albumId": 22,
+      "fechaLanzamiento": "2022-12-27",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 73,
+      "titulo": "Blinding Lights 73",
+      "duracion": 371,
+      "estado": "Activa",
+      "albumId": 23,
+      "fechaLanzamiento": "2023-01-01",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 74,
+      "titulo": "Save Your Tears 74",
+      "duracion": 378,
+      "estado": "Activa",
+      "albumId": 24,
+      "fechaLanzamiento": "2023-01-06",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 75,
+      "titulo": "Levitating 75",
+      "duracion": 125,
+      "estado": "Activa",
+      "albumId": 25,
+      "fechaLanzamiento": "2023-01-11",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 76,
+      "titulo": "Physical 76",
+      "duracion": 132,
+      "estado": "Activa",
+      "albumId": 26,
+      "fechaLanzamiento": "2023-01-16",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 77,
+      "titulo": "BZRP Session 53 77",
+      "duracion": 139,
+      "estado": "Activa",
+      "albumId": 27,
+      "fechaLanzamiento": "2023-01-21",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 78,
+      "titulo": "BZRP Session 52 78",
+      "duracion": 146,
+      "estado": "Activa",
+      "albumId": 28,
+      "fechaLanzamiento": "2023-01-26",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 79,
+      "titulo": "La Inocente 79",
+      "duracion": 153,
+      "estado": "Activa",
+      "albumId": 29,
+      "fechaLanzamiento": "2023-01-31",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 80,
+      "titulo": "Volando Remix 80",
+      "duracion": 160,
+      "estado": "Activa",
+      "albumId": 30,
+      "fechaLanzamiento": "2023-02-05",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 81,
+      "titulo": "Lala 81",
+      "duracion": 167,
+      "estado": "Activa",
+      "albumId": 31,
+      "fechaLanzamiento": "2023-02-10",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 82,
+      "titulo": "Girl 82",
+      "duracion": 174,
+      "estado": "Activa",
+      "albumId": 32,
+      "fechaLanzamiento": "2023-02-15",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 83,
+      "titulo": "Todo de Ti 83",
+      "duracion": 181,
+      "estado": "Activa",
+      "albumId": 33,
+      "fechaLanzamiento": "2023-02-20",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 84,
+      "titulo": "Desesperados 84",
+      "duracion": 188,
+      "estado": "Activa",
+      "albumId": 34,
+      "fechaLanzamiento": "2023-02-25",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 85,
+      "titulo": "China 85",
+      "duracion": 195,
+      "estado": "Activa",
+      "albumId": 35,
+      "fechaLanzamiento": "2023-03-02",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 86,
+      "titulo": "Secreto 86",
+      "duracion": 202,
+      "estado": "Activa",
+      "albumId": 36,
+      "fechaLanzamiento": "2023-03-07",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 87,
+      "titulo": "Mi Gente 87",
+      "duracion": 209,
+      "estado": "Activa",
+      "albumId": 37,
+      "fechaLanzamiento": "2023-03-12",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 88,
+      "titulo": "Azul 88",
+      "duracion": 216,
+      "estado": "Activa",
+      "albumId": 38,
+      "fechaLanzamiento": "2023-03-17",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 89,
+      "titulo": "Hawai 89",
+      "duracion": 223,
+      "estado": "Activa",
+      "albumId": 39,
+      "fechaLanzamiento": "2023-03-22",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 90,
+      "titulo": "Felices los 4 90",
+      "duracion": 230,
+      "estado": "Activa",
+      "albumId": 40,
+      "fechaLanzamiento": "2023-03-27",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 91,
+      "titulo": "Positions 91",
+      "duracion": 237,
+      "estado": "Activa",
+      "albumId": 41,
+      "fechaLanzamiento": "2023-04-01",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 92,
+      "titulo": "7 Rings 92",
+      "duracion": 244,
+      "estado": "Activa",
+      "albumId": 42,
+      "fechaLanzamiento": "2023-04-06",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 93,
+      "titulo": "Uptown Funk 93",
+      "duracion": 251,
+      "estado": "Activa",
+      "albumId": 43,
+      "fechaLanzamiento": "2023-04-11",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 94,
+      "titulo": "Locked Out of Heaven 94",
+      "duracion": 258,
+      "estado": "Activa",
+      "albumId": 44,
+      "fechaLanzamiento": "2023-04-16",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 95,
+      "titulo": "Vida de Rico 95",
+      "duracion": 265,
+      "estado": "Activa",
+      "albumId": 45,
+      "fechaLanzamiento": "2023-04-21",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 96,
+      "titulo": "Favorito 96",
+      "duracion": 272,
+      "estado": "Activa",
+      "albumId": 46,
+      "fechaLanzamiento": "2023-04-26",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 97,
+      "titulo": "Tacones Rojos 97",
+      "duracion": 279,
+      "estado": "Activa",
+      "albumId": 47,
+      "fechaLanzamiento": "2023-05-01",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 98,
+      "titulo": "Pareja del Año 98",
+      "duracion": 286,
+      "estado": "Activa",
+      "albumId": 48,
+      "fechaLanzamiento": "2023-05-06",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 99,
+      "titulo": "Besos en Guerra 99",
+      "duracion": 293,
+      "estado": "Activa",
+      "albumId": 49,
+      "fechaLanzamiento": "2023-05-11",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 100,
+      "titulo": "No Se Va 100",
+      "duracion": 300,
+      "estado": "Activa",
+      "albumId": 50,
+      "fechaLanzamiento": "2023-05-16",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 101,
+      "titulo": "Believer 101",
+      "duracion": 307,
+      "estado": "Activa",
+      "albumId": 1,
+      "fechaLanzamiento": "2023-05-21",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 102,
+      "titulo": "Radioactive 102",
+      "duracion": 314,
+      "estado": "Activa",
+      "albumId": 2,
+      "fechaLanzamiento": "2023-05-26",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 103,
+      "titulo": "Higher Power 103",
+      "duracion": 321,
+      "estado": "Activa",
+      "albumId": 3,
+      "fechaLanzamiento": "2023-05-31",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 104,
+      "titulo": "Yellow 104",
+      "duracion": 328,
+      "estado": "Activa",
+      "albumId": 4,
+      "fechaLanzamiento": "2023-06-05",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 105,
+      "titulo": "Drivers License 105",
+      "duracion": 335,
+      "estado": "Activa",
+      "albumId": 5,
+      "fechaLanzamiento": "2023-06-10",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 106,
+      "titulo": "Good 4 U 106",
+      "duracion": 342,
+      "estado": "Activa",
+      "albumId": 6,
+      "fechaLanzamiento": "2023-06-15",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 107,
+      "titulo": "Despecha 107",
+      "duracion": 349,
+      "estado": "Activa",
+      "albumId": 7,
+      "fechaLanzamiento": "2023-06-20",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 108,
+      "titulo": "Con Altura 108",
+      "duracion": 356,
+      "estado": "Activa",
+      "albumId": 8,
+      "fechaLanzamiento": "2023-06-25",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 109,
+      "titulo": "Wapo Traketero 109",
+      "duracion": 363,
+      "estado": "Activa",
+      "albumId": 9,
+      "fechaLanzamiento": "2023-06-30",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 110,
+      "titulo": "Mamichula 110",
+      "duracion": 370,
+      "estado": "Activa",
+      "albumId": 10,
+      "fechaLanzamiento": "2023-07-05",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 111,
+      "titulo": "La Triple T 111",
+      "duracion": 377,
+      "estado": "Activa",
+      "albumId": 11,
+      "fechaLanzamiento": "2023-07-10",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 112,
+      "titulo": "Bar 112",
+      "duracion": 124,
+      "estado": "Activa",
+      "albumId": 12,
+      "fechaLanzamiento": "2023-07-15",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 113,
+      "titulo": "Adan y Eva 113",
+      "duracion": 131,
+      "estado": "Activa",
+      "albumId": 13,
+      "fechaLanzamiento": "2023-07-20",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 114,
+      "titulo": "Plan A 114",
+      "duracion": 138,
+      "estado": "Activa",
+      "albumId": 14,
+      "fechaLanzamiento": "2023-07-25",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 115,
+      "titulo": "Si No Estas 115",
+      "duracion": 145,
+      "estado": "Activa",
+      "albumId": 15,
+      "fechaLanzamiento": "2023-07-30",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 116,
+      "titulo": "Quito de Noche 116",
+      "duracion": 152,
+      "estado": "Activa",
+      "albumId": 16,
+      "fechaLanzamiento": "2023-08-04",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 117,
+      "titulo": "Titi Me Pregunto 117",
+      "duracion": 159,
+      "estado": "Activa",
+      "albumId": 17,
+      "fechaLanzamiento": "2023-08-09",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 118,
+      "titulo": "Me Porto Bonito 118",
+      "duracion": 166,
+      "estado": "Activa",
+      "albumId": 18,
+      "fechaLanzamiento": "2023-08-14",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 119,
+      "titulo": "Ojitos Lindos 119",
+      "duracion": 173,
+      "estado": "Activa",
+      "albumId": 19,
+      "fechaLanzamiento": "2023-08-19",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 120,
+      "titulo": "TQG 120",
+      "duracion": 180,
+      "estado": "Inactiva",
+      "albumId": 20,
+      "fechaLanzamiento": "2023-08-24",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 121,
+      "titulo": "Mientras Me Curo del Cora 121",
+      "duracion": 187,
+      "estado": "Activa",
+      "albumId": 21,
+      "fechaLanzamiento": "2023-08-29",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 122,
+      "titulo": "Provenza 122",
+      "duracion": 194,
+      "estado": "Activa",
+      "albumId": 22,
+      "fechaLanzamiento": "2023-09-03",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 123,
+      "titulo": "Monastery 123",
+      "duracion": 201,
+      "estado": "Activa",
+      "albumId": 23,
+      "fechaLanzamiento": "2023-09-08",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 124,
+      "titulo": "Classy 101 124",
+      "duracion": 208,
+      "estado": "Activa",
+      "albumId": 24,
+      "fechaLanzamiento": "2023-09-13",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 125,
+      "titulo": "Te Felicito 125",
+      "duracion": 215,
+      "estado": "Activa",
+      "albumId": 25,
+      "fechaLanzamiento": "2023-09-18",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 126,
+      "titulo": "Antologia 126",
+      "duracion": 222,
+      "estado": "Activa",
+      "albumId": 26,
+      "fechaLanzamiento": "2023-09-23",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 127,
+      "titulo": "Gods Plan 127",
+      "duracion": 229,
+      "estado": "Activa",
+      "albumId": 27,
+      "fechaLanzamiento": "2023-09-28",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 128,
+      "titulo": "In My Feelings 128",
+      "duracion": 236,
+      "estado": "Activa",
+      "albumId": 28,
+      "fechaLanzamiento": "2023-10-03",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 129,
+      "titulo": "Anti Hero 129",
+      "duracion": 243,
+      "estado": "Activa",
+      "albumId": 29,
+      "fechaLanzamiento": "2023-10-08",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 130,
+      "titulo": "Lavender Haze 130",
+      "duracion": 250,
+      "estado": "Activa",
+      "albumId": 30,
+      "fechaLanzamiento": "2023-10-13",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 131,
+      "titulo": "Blinding Lights 131",
+      "duracion": 257,
+      "estado": "Activa",
+      "albumId": 31,
+      "fechaLanzamiento": "2023-10-18",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 132,
+      "titulo": "Save Your Tears 132",
+      "duracion": 264,
+      "estado": "Activa",
+      "albumId": 32,
+      "fechaLanzamiento": "2023-10-23",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 133,
+      "titulo": "Levitating 133",
+      "duracion": 271,
+      "estado": "Activa",
+      "albumId": 33,
+      "fechaLanzamiento": "2023-10-28",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 134,
+      "titulo": "Physical 134",
+      "duracion": 278,
+      "estado": "Activa",
+      "albumId": 34,
+      "fechaLanzamiento": "2023-11-02",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 135,
+      "titulo": "BZRP Session 53 135",
+      "duracion": 285,
+      "estado": "Activa",
+      "albumId": 35,
+      "fechaLanzamiento": "2023-11-07",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 136,
+      "titulo": "BZRP Session 52 136",
+      "duracion": 292,
+      "estado": "Activa",
+      "albumId": 36,
+      "fechaLanzamiento": "2023-11-12",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 137,
+      "titulo": "La Inocente 137",
+      "duracion": 299,
+      "estado": "Activa",
+      "albumId": 37,
+      "fechaLanzamiento": "2023-11-17",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 138,
+      "titulo": "Volando Remix 138",
+      "duracion": 306,
+      "estado": "Activa",
+      "albumId": 38,
+      "fechaLanzamiento": "2023-11-22",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 139,
+      "titulo": "Lala 139",
+      "duracion": 313,
+      "estado": "Activa",
+      "albumId": 39,
+      "fechaLanzamiento": "2023-11-27",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 140,
+      "titulo": "Girl 140",
+      "duracion": 320,
+      "estado": "Activa",
+      "albumId": 40,
+      "fechaLanzamiento": "2023-12-02",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 141,
+      "titulo": "Todo de Ti 141",
+      "duracion": 327,
+      "estado": "Activa",
+      "albumId": 41,
+      "fechaLanzamiento": "2023-12-07",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 142,
+      "titulo": "Desesperados 142",
+      "duracion": 334,
+      "estado": "Activa",
+      "albumId": 42,
+      "fechaLanzamiento": "2023-12-12",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 143,
+      "titulo": "China 143",
+      "duracion": 341,
+      "estado": "Activa",
+      "albumId": 43,
+      "fechaLanzamiento": "2023-12-17",
+      "generos": [
+        {
+          "generoId": 3,
+          "nombre": "Rock"
+        }
+      ]
+    },
+    {
+      "cancionId": 144,
+      "titulo": "Secreto 144",
+      "duracion": 348,
+      "estado": "Activa",
+      "albumId": 44,
+      "fechaLanzamiento": "2023-12-22",
+      "generos": [
+        {
+          "generoId": 4,
+          "nombre": "Trap"
+        }
+      ]
+    },
+    {
+      "cancionId": 145,
+      "titulo": "Mi Gente 145",
+      "duracion": 355,
+      "estado": "Activa",
+      "albumId": 45,
+      "fechaLanzamiento": "2023-12-27",
+      "generos": [
+        {
+          "generoId": 5,
+          "nombre": "Salsa"
+        }
+      ]
+    },
+    {
+      "cancionId": 146,
+      "titulo": "Azul 146",
+      "duracion": 362,
+      "estado": "Activa",
+      "albumId": 46,
+      "fechaLanzamiento": "2024-01-01",
+      "generos": [
+        {
+          "generoId": 6,
+          "nombre": "Bachata"
+        }
+      ]
+    },
+    {
+      "cancionId": 147,
+      "titulo": "Hawai 147",
+      "duracion": 369,
+      "estado": "Activa",
+      "albumId": 47,
+      "fechaLanzamiento": "2024-01-06",
+      "generos": [
+        {
+          "generoId": 7,
+          "nombre": "Electrónica"
+        }
+      ]
+    },
+    {
+      "cancionId": 148,
+      "titulo": "Felices los 4 148",
+      "duracion": 376,
+      "estado": "Activa",
+      "albumId": 48,
+      "fechaLanzamiento": "2024-01-11",
+      "generos": [
+        {
+          "generoId": 8,
+          "nombre": "Hip Hop"
+        }
+      ]
+    },
+    {
+      "cancionId": 149,
+      "titulo": "Positions 149",
+      "duracion": 123,
+      "estado": "Activa",
+      "albumId": 49,
+      "fechaLanzamiento": "2024-01-16",
+      "generos": [
+        {
+          "generoId": 9,
+          "nombre": "Balada"
+        }
+      ]
+    },
+    {
+      "cancionId": 150,
+      "titulo": "7 Rings 150",
+      "duracion": 130,
+      "estado": "Activa",
+      "albumId": 50,
+      "fechaLanzamiento": "2024-01-21",
+      "generos": [
+        {
+          "generoId": 10,
+          "nombre": "Indie"
+        }
+      ]
+    },
+    {
+      "cancionId": 151,
+      "titulo": "Despactio mix",
+      "duracion": 120,
+      "estado": "Activa",
+      "albumId": 51,
+      "fechaLanzamiento": "2026-05-27"
+    },
+    {
+      "cancionId": 152,
+      "titulo": "PRIMERA",
+      "duracion": 120,
+      "estado": "Activa",
+      "albumId": 52,
+      "fechaLanzamiento": "2026-05-29"
+    },
+    {
+      "cancionId": 153,
+      "titulo": "Luz de Medianoche",
+      "duracion": 210,
+      "estado": "Activa",
+      "albumId": 53,
+      "fechaLanzamiento": "2026-01-15",
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        },
+        {
+          "generoId": 11,
+          "nombre": "Urbano Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 154,
+      "titulo": "Quito Vibra",
+      "duracion": 195,
+      "estado": "Activa",
+      "albumId": 53,
+      "fechaLanzamiento": "2026-01-16",
+      "generos": [
+        {
+          "generoId": 11,
+          "nombre": "Urbano Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 155,
+      "titulo": "Mix-Ballenato",
+      "duracion": 230,
+      "estado": "Activa",
+      "albumId": 53,
+      "generos": [
+        {
+          "generoId": 2,
+          "nombre": "Pop Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 156,
+      "titulo": "Cumbia-Mix",
+      "duracion": 205,
+      "estado": "Inactiva",
+      "albumId": 55,
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        },
+        {
+          "generoId": 11,
+          "nombre": "Urbano Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 157,
+      "titulo": "Modo Premium",
+      "duracion": 188,
+      "estado": "Activa",
+      "albumId": 54,
+      "fechaLanzamiento": "2026-03-21",
+      "generos": [
+        {
+          "generoId": 1,
+          "nombre": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "cancionId": 158,
+      "titulo": "Replay Infinito",
+      "duracion": 240,
+      "estado": "Activa",
+      "albumId": 54,
+      "fechaLanzamiento": "2026-03-22",
+      "generos": [
+        {
+          "generoId": 11,
+          "nombre": "Urbano Latino"
+        }
+      ]
+    },
+    {
+      "cancionId": 159,
+      "titulo": "Segunda",
+      "duracion": 120,
+      "estado": "Activa",
+      "albumId": 56,
+      "fechaLanzamiento": "2026-05-31"
+    }
+  ]
+}

@@ -1,0 +1,725 @@
+{
+  "recomendaciones": [
+    {
+      "recomendacionId": 1,
+      "usuarioId": 1,
+      "cancionId": 9,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 2,
+      "usuarioId": 2,
+      "cancionId": 18,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 3,
+      "usuarioId": 3,
+      "cancionId": 27,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 4,
+      "usuarioId": 4,
+      "cancionId": 36,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 5,
+      "usuarioId": 5,
+      "cancionId": 45,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 6,
+      "usuarioId": 6,
+      "cancionId": 54,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 7,
+      "usuarioId": 7,
+      "cancionId": 63,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 8,
+      "usuarioId": 8,
+      "cancionId": 72,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 9,
+      "usuarioId": 9,
+      "cancionId": 81,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 10,
+      "usuarioId": 10,
+      "cancionId": 90,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 11,
+      "usuarioId": 11,
+      "cancionId": 99,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 12,
+      "usuarioId": 12,
+      "cancionId": 108,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 13,
+      "usuarioId": 13,
+      "cancionId": 117,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 14,
+      "usuarioId": 14,
+      "cancionId": 126,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 15,
+      "usuarioId": 15,
+      "cancionId": 135,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 16,
+      "usuarioId": 16,
+      "cancionId": 144,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 17,
+      "usuarioId": 17,
+      "cancionId": 3,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 18,
+      "usuarioId": 18,
+      "cancionId": 12,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 19,
+      "usuarioId": 19,
+      "cancionId": 21,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 20,
+      "usuarioId": 20,
+      "cancionId": 30,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 21,
+      "usuarioId": 21,
+      "cancionId": 39,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 22,
+      "usuarioId": 22,
+      "cancionId": 48,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 23,
+      "usuarioId": 23,
+      "cancionId": 57,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 24,
+      "usuarioId": 24,
+      "cancionId": 66,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 25,
+      "usuarioId": 25,
+      "cancionId": 75,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 26,
+      "usuarioId": 26,
+      "cancionId": 84,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 27,
+      "usuarioId": 27,
+      "cancionId": 93,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 28,
+      "usuarioId": 28,
+      "cancionId": 102,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 29,
+      "usuarioId": 29,
+      "cancionId": 111,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 30,
+      "usuarioId": 30,
+      "cancionId": 121,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 31,
+      "usuarioId": 31,
+      "cancionId": 129,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 32,
+      "usuarioId": 32,
+      "cancionId": 138,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 33,
+      "usuarioId": 33,
+      "cancionId": 147,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 34,
+      "usuarioId": 34,
+      "cancionId": 6,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 35,
+      "usuarioId": 35,
+      "cancionId": 15,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 36,
+      "usuarioId": 36,
+      "cancionId": 24,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 37,
+      "usuarioId": 37,
+      "cancionId": 33,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 38,
+      "usuarioId": 38,
+      "cancionId": 42,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 39,
+      "usuarioId": 39,
+      "cancionId": 51,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 40,
+      "usuarioId": 40,
+      "cancionId": 60,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 41,
+      "usuarioId": 41,
+      "cancionId": 69,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 42,
+      "usuarioId": 42,
+      "cancionId": 78,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 43,
+      "usuarioId": 43,
+      "cancionId": 87,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 44,
+      "usuarioId": 44,
+      "cancionId": 96,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 45,
+      "usuarioId": 45,
+      "cancionId": 105,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 46,
+      "usuarioId": 46,
+      "cancionId": 114,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 47,
+      "usuarioId": 47,
+      "cancionId": 123,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 48,
+      "usuarioId": 48,
+      "cancionId": 132,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 49,
+      "usuarioId": 49,
+      "cancionId": 141,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 50,
+      "usuarioId": 50,
+      "cancionId": 150,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 51,
+      "usuarioId": 1,
+      "cancionId": 9,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 52,
+      "usuarioId": 2,
+      "cancionId": 18,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 53,
+      "usuarioId": 3,
+      "cancionId": 27,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 54,
+      "usuarioId": 4,
+      "cancionId": 36,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 55,
+      "usuarioId": 5,
+      "cancionId": 45,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 56,
+      "usuarioId": 6,
+      "cancionId": 54,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 57,
+      "usuarioId": 7,
+      "cancionId": 63,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 58,
+      "usuarioId": 8,
+      "cancionId": 72,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 59,
+      "usuarioId": 9,
+      "cancionId": 81,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 60,
+      "usuarioId": 10,
+      "cancionId": 90,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 61,
+      "usuarioId": 11,
+      "cancionId": 99,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 62,
+      "usuarioId": 12,
+      "cancionId": 108,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 63,
+      "usuarioId": 13,
+      "cancionId": 117,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 64,
+      "usuarioId": 14,
+      "cancionId": 126,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 65,
+      "usuarioId": 15,
+      "cancionId": 135,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 66,
+      "usuarioId": 16,
+      "cancionId": 144,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 67,
+      "usuarioId": 17,
+      "cancionId": 3,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 68,
+      "usuarioId": 18,
+      "cancionId": 12,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 69,
+      "usuarioId": 19,
+      "cancionId": 21,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 70,
+      "usuarioId": 20,
+      "cancionId": 30,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 71,
+      "usuarioId": 21,
+      "cancionId": 39,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 72,
+      "usuarioId": 22,
+      "cancionId": 48,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 73,
+      "usuarioId": 23,
+      "cancionId": 57,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 74,
+      "usuarioId": 24,
+      "cancionId": 66,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 75,
+      "usuarioId": 25,
+      "cancionId": 75,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 76,
+      "usuarioId": 26,
+      "cancionId": 84,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 77,
+      "usuarioId": 27,
+      "cancionId": 93,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 78,
+      "usuarioId": 28,
+      "cancionId": 102,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 79,
+      "usuarioId": 29,
+      "cancionId": 111,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 80,
+      "usuarioId": 30,
+      "cancionId": 121,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 81,
+      "usuarioId": 31,
+      "cancionId": 129,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 82,
+      "usuarioId": 32,
+      "cancionId": 138,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 83,
+      "usuarioId": 33,
+      "cancionId": 147,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 84,
+      "usuarioId": 34,
+      "cancionId": 6,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 85,
+      "usuarioId": 35,
+      "cancionId": 15,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 86,
+      "usuarioId": 36,
+      "cancionId": 24,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 87,
+      "usuarioId": 37,
+      "cancionId": 33,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 88,
+      "usuarioId": 38,
+      "cancionId": 42,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 89,
+      "usuarioId": 39,
+      "cancionId": 51,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 90,
+      "usuarioId": 40,
+      "cancionId": 60,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 91,
+      "usuarioId": 41,
+      "cancionId": 69,
+      "fechaGeneracion": "2025-04-16T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 92,
+      "usuarioId": 42,
+      "cancionId": 78,
+      "fechaGeneracion": "2025-04-17T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 93,
+      "usuarioId": 43,
+      "cancionId": 87,
+      "fechaGeneracion": "2025-04-18T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 94,
+      "usuarioId": 44,
+      "cancionId": 96,
+      "fechaGeneracion": "2025-04-19T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 95,
+      "usuarioId": 45,
+      "cancionId": 105,
+      "fechaGeneracion": "2025-04-20T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 96,
+      "usuarioId": 46,
+      "cancionId": 114,
+      "fechaGeneracion": "2025-04-21T00:00:00",
+      "motivo": "Basado en canciones escuchadas"
+    },
+    {
+      "recomendacionId": 97,
+      "usuarioId": 47,
+      "cancionId": 123,
+      "fechaGeneracion": "2025-04-22T00:00:00",
+      "motivo": "Basado en artistas seguidos"
+    },
+    {
+      "recomendacionId": 98,
+      "usuarioId": 48,
+      "cancionId": 132,
+      "fechaGeneracion": "2025-04-23T00:00:00",
+      "motivo": "Basado en géneros favoritos"
+    },
+    {
+      "recomendacionId": 99,
+      "usuarioId": 49,
+      "cancionId": 141,
+      "fechaGeneracion": "2025-04-24T00:00:00",
+      "motivo": "Basado en canciones populares"
+    },
+    {
+      "recomendacionId": 100,
+      "usuarioId": 50,
+      "cancionId": 150,
+      "fechaGeneracion": "2025-04-15T00:00:00",
+      "motivo": "Basado en playlists similares"
+    },
+    {
+      "recomendacionId": 101,
+      "usuarioId": 53,
+      "cancionId": 153,
+      "fechaGeneracion": "2026-05-29T02:05:49.990",
+      "motivo": "Recomendada porque escuchas mucho a Ariel Flow"
+    },
+    {
+      "recomendacionId": 102,
+      "usuarioId": 53,
+      "cancionId": 156,
+      "fechaGeneracion": "2026-05-29T02:05:49.990",
+      "motivo": "Basada en tus canciones más reproducidas"
+    },
+    {
+      "recomendacionId": 103,
+      "usuarioId": 53,
+      "cancionId": 158,
+      "fechaGeneracion": "2026-05-29T02:05:49.990",
+      "motivo": "Nueva canción del artista que sigues"
+    }
+  ]
+}

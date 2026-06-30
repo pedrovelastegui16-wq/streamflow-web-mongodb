@@ -1,0 +1,100 @@
+{
+  "suscripciones": [
+    {
+      "suscripcionId": 1,
+      "usuarioId": 1,
+      "tipoPlan": "Mensual",
+      "estado": "Activa",
+      "fechaInicio": "2025-04-01",
+      "fechaFin": "2025-05-01",
+      "fechaCreacion": "2025-04-01T09:20:00Z"
+    }
+  ],
+  "playlists": [
+    {
+      "playlistId": 1,
+      "nombre": "Favoritas para estudiar",
+      "usuarioId": 1,
+      "fechaCreacion": "2025-04-02T10:00:00Z",
+      "privacidad": "Privada",
+      "estado": "Activa",
+      "canciones": [
+        {
+          "cancionId": 1,
+          "fechaAgregada": "2025-04-02T10:05:00Z",
+          "orden": 1
+        },
+        {
+          "cancionId": 3,
+          "fechaAgregada": "2025-04-02T10:07:00Z",
+          "orden": 2
+        }
+      ]
+    }
+  ],
+  "pagos": [
+    {
+      "pagoId": 1,
+      "suscripcionId": 1,
+      "monto": 9.99,
+      "fechaPago": "2025-04-01T09:25:00Z",
+      "metodoPago": "Tarjeta",
+      "estadoPago": "Aprobado"
+    }
+  ],
+  "reproducciones": [
+    {
+      "reproduccionId": 1,
+      "usuarioId": 1,
+      "cancionId": 1,
+      "fechaHora": "2025-04-10T18:30:00Z",
+      "duracionEscuchada": 214,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Web"
+    },
+    {
+      "reproduccionId": 2,
+      "usuarioId": 1,
+      "cancionId": 3,
+      "fechaHora": "2025-04-11T19:10:00Z",
+      "duracionEscuchada": 180,
+      "paisReproduccion": "Ecuador",
+      "dispositivo": "Movil"
+    },
+    {
+      "reproduccionId": 3,
+      "usuarioId": 2,
+      "cancionId": 3,
+      "fechaHora": "2025-04-12T20:00:00Z",
+      "duracionEscuchada": 205,
+      "paisReproduccion": "Colombia",
+      "dispositivo": "Web"
+    }
+  ],
+  "regalias": [
+    {
+      "regaliaId": 1,
+      "artistaId": 1,
+      "cancionId": 1,
+      "periodoInicio": "2025-04-01",
+      "periodoFin": "2025-04-30",
+      "totalReproducciones": 1,
+      "montoPorReproduccion": 0.005,
+      "montoTotal": 0.01,
+      "estadoPago": "Pendiente"
+    }
+  ],
+  "notificaciones": [
+    {
+      "notificacionId": 1,
+      "usuarioId": 1,
+      "titulo": "Pago aprobado",
+      "mensaje": "Tu suscripcion mensual se activo correctamente.",
+      "tipo": "pago",
+      "leida": false,
+      "fechaCreacion": "2025-04-01T09:30:00Z",
+      "referenciaTipo": "Suscripcion",
+      "referenciaId": 1
+    }
+  ]
+}

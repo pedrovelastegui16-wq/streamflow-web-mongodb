@@ -1,0 +1,59 @@
+{
+  "disqueras": [
+    {
+      "disqueraId": 1,
+      "nombre": "Sony Music",
+      "pais": "Estados Unidos"
+    },
+    {
+      "disqueraId": 2,
+      "nombre": "Universal Music",
+      "pais": "Estados Unidos"
+    },
+    {
+      "disqueraId": 3,
+      "nombre": "Warner Music",
+      "pais": "Estados Unidos"
+    },
+    {
+      "disqueraId": 4,
+      "nombre": "Rimas Entertainment",
+      "pais": "Puerto Rico"
+    },
+    {
+      "disqueraId": 5,
+      "nombre": "Dale Play Records",
+      "pais": "Argentina"
+    },
+    {
+      "disqueraId": 6,
+      "nombre": "Pina Records",
+      "pais": "Puerto Rico"
+    },
+    {
+      "disqueraId": 7,
+      "nombre": "EMI Music",
+      "pais": "Reino Unido"
+    },
+    {
+      "disqueraId": 8,
+      "nombre": "Interscope Records",
+      "pais": "Estados Unidos"
+    },
+    {
+      "disqueraId": 9,
+      "nombre": "Independiente Latino",
+      "pais": "Ecuador"
+    },
+    {
+      "disqueraId": 10,
+      "nombre": "La Industria Inc",
+      "pais": "Colombia"
+    },
+    {
+      "disqueraId": 11,
+      "nombre": "StreamFlow Records",
+      "pais": "Ecuador"
+    }
+  ]
+}
